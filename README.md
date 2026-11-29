@@ -53,6 +53,10 @@ The statement candidate intentionally contains the required `main` placeholder f
 
 Historical build records are in [verification](verification); exact source provenance and the recorded API adaptations are in [provenance](provenance). Paths in archived evidence refer to the original proof bundle; the default 4.33 project is now at the repository root. The reproduction commands above require no private checkout.
 
+## AI usage and responsibility
+
+**Author's disclaimer:** Codex was used for ideation and Lean formalization. The proofs use machinery that I developed in [*Bimodule String Diagrams and the Generalized Mackey Decomposition*](https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean). I take full responsibility for the correctness of the proofs and their formalization.
+
 ## Attribution and licence
 
 The original question is due to Mee Seong Im and Can Ozan Oğuz. Owner-library and generated-proof provenance is retained. This contribution is released under [Apache-2.0](LICENSE); see [NOTICE](NOTICE). GitHub authorship and any eventual site credit belong to **Alphabeta-Math**.

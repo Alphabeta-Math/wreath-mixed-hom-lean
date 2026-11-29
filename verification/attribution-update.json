@@ -1,0 +1,6 @@
+{
+  "statement_sha256_before": "cd5e6e587715f6b5562f4ac8f4bf5467f387b82d7429b4347e1743c801aec904",
+  "statement_sha256_after": "04c4b09619eb1952e84738332b68bead7096e36018afe11c1824476bc36eea98",
+  "site_comment_stripped_code_identical": true,
+  "change": "Author AI-use/responsibility disclaimer and paper GitHub citation, in comments only."
+}

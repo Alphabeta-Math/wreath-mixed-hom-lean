@@ -7,15 +7,16 @@
   "changed_files": [
     "statements/arxiv-2106.07776.lean"
   ],
-  "statement_commit": "8b424aa635967c3e6edb580cf9c1684b2e4b4cd3",
-  "statement_sha256": "cd5e6e587715f6b5562f4ac8f4bf5467f387b82d7429b4347e1743c801aec904",
+  "statement_commit": "3f7b5171002d6be9d929799bf3ecf991678cb87d",
+  "statement_sha256": "04c4b09619eb1952e84738332b68bead7096e36018afe11c1824476bc36eea98",
   "proof_candidate_sha256": "58f0ad66e8d0af5bf10e832627ee2a35ab3e958316e03668b64aa1c13322e99e",
-  "review_materials": "https://github.com/Alphabeta-Math/open-math-agents/tree/review/wreath-mixed-hom-materials/research/wreath-mixed-hom",
+  "review_materials": "https://github.com/Alphabeta-Math/wreath-mixed-hom-lean",
   "artifact_commit": "4ebfa6a011dee3bef6136ebb56da6c3559a78ec0",
   "local_statement_check": "statement-check.json",
   "local_exact_proof_check": "proof-check-final.json",
   "statement_review_status": "Awaiting maintainer/human review of exact translation and first-bullet scope under broad catalogue ID.",
   "official_proof_pr_status": "Prepared; not filed before statement review/merge.",
   "site_credit_status": "Not awarded; follows official acceptance under GitHub author.",
-  "github_ci_status_at_last_read": "No checks reported yet; no remote CI acceptance claimed."
+  "github_ci_status_at_last_read": "No checks reported yet; no remote CI acceptance claimed.",
+  "attribution_update": "Codex ideation and Lean formalization, Ian Xiao responsibility statement, and string-diagram/Mackey paper citation added to article, repository and PR; mathematical Lean code unchanged."
 }

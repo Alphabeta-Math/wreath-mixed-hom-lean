@@ -7,3 +7,8 @@ retained in the provenance archive and dependency manifest.
 
 The proof uses Mathlib as a separately pinned dependency. Mathlib caches and
 compiled objects are not included in this bundle; its own license applies.
+
+The balanced-biset, linearization and orbit-sum machinery is developed in:
+Ian Xiao, Bimodule String Diagrams and the Generalized Mackey Decomposition.
+https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean
+The English proof cites the applicable framework and constructions.

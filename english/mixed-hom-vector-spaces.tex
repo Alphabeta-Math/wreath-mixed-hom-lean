@@ -18,7 +18,10 @@
 }
 \begin{document}
 \maketitle
-\noindent\textbf{Status.} The English vector-space argument below and its Lean counterpart are complete. The actual tensor-bimodule Hom basis, recursive orbit labels, closed dimension formulas, and displayed full-average formula on every pure tensor have passed native Lean compilation and standard-axiom audits. No native workflow acceptance, worldwide novelty, complete category presentation, or solution of every question in the source paper is claimed.
+\noindent\textbf{AI usage and responsibility.} Codex was used for ideation and Lean formalization. The proofs use machinery that I developed in \emph{Bimodule String Diagrams and the Generalized Mackey Decomposition}~\cite{XiaoMackey}. I take full responsibility for the correctness of the proofs and their formalization.
+\medskip
+
+\noindent\textbf{Status.} The English vector-space argument below and its Lean counterpart are complete. The actual tensor-bimodule Hom basis, recursive orbit labels, closed dimension formulas, and displayed full-average formula on every pure tensor have passed native Lean compilation and standard-axiom audits.
 
 \section{Setting and statement}
 Let $\kk$ be a field of characteristic zero. Define finite groups
@@ -204,6 +207,8 @@ $f_m=P_m(c_s+2^{m-s}-1)=F(s,m)$.
 The representative of each prescribed conjugacy class at the base may also be chosen arbitrarily within that class. All higher coset and partial-orbit representatives use the coordinate recursions above. A change within the specified residual orbit leaves the full group average unchanged: if the new point is obtained by acting by $h_0$, replace the summation index $h$ by $hh_0$. This is also proved in Lean, so the harmless base representative choice does not change the displayed basis maps.
 
 \section{From labels to all bimodule maps}
+We use the balanced-biset and induction--restriction bimodule framework developed in \cite[``The diagrammatic bimodule category'']{XiaoMackey}. The tower-specific orbit classifications needed here were proved above.
+
 Let
 \[
  X_q=A_m\times_{A_q}A_n
@@ -226,6 +231,8 @@ Its inverse sends $y$ to the map $g\otimes k\mapsto gyk$.
 \begin{proof}
 Bimodule linearity determines $f$ from $y=f(1\otimes1)$. The balancing equality $h\otimes1=1\otimes h$ for $h\in A_p$ implies $hy=yh$, precisely the invariant condition. Conversely that equality makes $g\otimes k\mapsto gyk$ balanced over every group-basis element of $\kk[A_p]$, and hence over the whole algebra by linearity. It is left and right linear, and the two constructions are inverse.
 \end{proof}
+
+The fibre reduction below uses the double-coset and residual-intersection mechanism of the generalized Mackey decomposition in \cite[``Generalized Mackey theorem for conjugate embeddings'']{XiaoMackey}. We give the required quotient argument explicitly for the present tower.
 
 \begin{lemma}[Orbit fibres]\label{lem:fibres}
 The $A_p$-orbits in $X_q$ are indexed without repetition by
@@ -260,7 +267,7 @@ If $d$ is a minus representative this group is trivial, so each $r\in A_m$ gives
 \end{proof}
 
 \begin{proof}[Proof of Theorem~\ref{thm:main}]
-For any finite group acting on a finite set, a vector in its permutation module is invariant precisely when its coefficients are constant on each orbit. The sums over distinct points of each orbit are therefore a basis of the invariant subspace: they span every invariant vector, and have pairwise disjoint nonempty supports.
+We apply the orbit-sum method used for induction-bimodule maps in \cite[``Maps between induction bimodules'']{XiaoMackey}. For any finite group acting on a finite set, a vector in its permutation module is invariant precisely when its coefficients are constant on each orbit. The sums over distinct points of each orbit are therefore a basis of the invariant subspace: they span every invariant vector, and have pairwise disjoint nonempty supports.
 
 By Lemma~\ref{lem:fibres}, our labels index exactly those orbits. The vector
 \[
@@ -308,6 +315,8 @@ corresponding to $a_0=1$. The individual conjugate tensors printed in Propositio
 The embedded tower and coset normal forms, double-coset classification and residual intersections, partial conjugation orbits, algebra-balanced tensor model, Hom evaluation equivalence, assembled mixed-Hom basis, exact full-average maps and both dimension formulas are now proved in Lean. Over fields of positive characteristic the unnormalized full-group sums in \eqref{eq:basis} can vanish. The distinct-orbit coefficient basis remains valid over every field; the displayed full-average basis is claimed only in characteristic zero.
 
 \section{Lean correspondence and prerequisites}
+The formalization reuses the balanced-biset and linearization machinery accompanying \cite{XiaoMackey}, including the \texttt{Biset}, \texttt{Linear} and \texttt{Balanced} modules of its \texttt{MackeyDiagrams} library. It also adapts that development's orbit-coordinate proofs; the exact source provenance is retained in this repository.
+
 The Lean development uses Mathlib's actual regular wreath products, subgroup and double-coset quotients, finite-support modules, tensor products, linear equivalences and bases. The balanced tensor is the quotient by all group-algebra balancing relations; its identification with the balanced-set module and its exterior actions are proved. The coefficient-function basis works over any field; the displayed unnormalized full averages use characteristic zero exactly as stated above.
 
 The important correspondences are:
@@ -319,12 +328,17 @@ The important correspondences are:
 \item Theorem~\ref{thm:main}: \texttt{WreathMixedHomBasis} and \texttt{WreathMixedHomAverageBasis}, including the exact full-average formula on every pure tensor.
 \item The closed counts are proved in \texttt{TreeMixedCard}. The main declarations \texttt{dimension} and \texttt{dimension\_rational} are in namespace \texttt{WreathMixedHom}. The recursive $c_s$ is proved to count actual conjugacy classes.
 \end{itemize}
-The complete prerequisite ledger records exact declarations, source hashes, Mathlib inputs and compiler evidence. Native checks use Lean~4.36.0-rc2 and Mathlib revision \texttt{65d730f7}. The full standalone proof also compiles on the site's Lean~4.33.1 and Mathlib revision \texttt{0df444a3}, after import and API-name adaptations with unchanged mathematical statements and arguments. Axiom audits contain only \texttt{propext}, \texttt{Classical.choice}, and \texttt{Quot.sound}; there is no \texttt{sorry}. This does not assert acceptance by a site's human statement review or any full article-workflow gate.
+The complete prerequisite ledger records exact declarations, source hashes, Mathlib inputs and compiler evidence. Native checks use Lean~4.36.0-rc2 and Mathlib revision \texttt{65d730f7}. The full standalone proof also compiles on the site's Lean~4.33.1 and Mathlib revision \texttt{0df444a3}, after import and API-name adaptations with unchanged mathematical statements and arguments. Axiom audits contain only \texttt{propext}, \texttt{Classical.choice}, and \texttt{Quot.sound}; there is no \texttt{sorry}.
 
-\begin{thebibliography}{1}
+\begin{thebibliography}{2}
 \bibitem{IO} Mee Seong Im and Can Ozan O\u{g}uz,
 \emph{Natural transformations between induction and restriction on iterated wreath product of symmetric group of order 2},
 arXiv:\href{https://arxiv.org/abs/2106.07776v2}{2106.07776v2}, 9 October 2022.
 Exact references above use the original PDF page numbers.
+\bibitem{XiaoMackey} Ian Xiao,
+\emph{Bimodule String Diagrams and the Generalized Mackey Decomposition},
+paper and accompanying Lean development, 2026.
+\href{https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean}{GitHub repository and Lean sources};
+\href{https://getcurious.cc/downloads/mackey-bimodules.pdf}{paper PDF}.
 \end{thebibliography}
 \end{document}
