@@ -65,3 +65,5 @@ The original question is due to Mee Seong Im and Can Ozan Oğuz. Owner-library a
 ## Abstract and submission review, 30 November 2026
 
 Both articles now identify the exact source question, its scope, and the specific use of Ian Xiao’s string-diagram machinery. [Two independent GPT-6.1 Sol/high reviews](docs/reviews/abstract-20261130) accepted the abstracts and the new one-step statement. The mathematical sections and existing proofs are unchanged. The source findings and reading limits are recorded in the review reports.
+
+[Published PDF](https://getcurious.cc/downloads/wreath-mixed-hom.pdf) · [Source-scoped draft PR #99806](https://github.com/lefttosolve2/open-math-agents/pull/99806) · [Publication record](docs/publication-20261130.json). The draft awaits catalogue scope splitting and human translation review.

@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-30",
+  "author": "Ian Xiao",
+  "githubAccount": "Alphabeta-Math",
+  "pr": "https://github.com/lefttosolve2/open-math-agents/pull/99806",
+  "prStatus": "open draft; catalogue scope split and human translation review pending",
+  "scope": "One source subquestion; no claim of the full category or accepted-proof credit",
+  "publishedProofCommit": "d7890f1d0a0c117c63d1f2b17d12155e6279f9d8",
+  "pdf": "https://getcurious.cc/downloads/wreath-mixed-hom.pdf",
+  "pdfSha256": "ae1968272297be878d2b180cdf8ec6d39ae46d78ff0193e99e0d990d82ce1c01",
+  "siteCommit": "c59ff8662edf8bec8e5178d33c71578b5518978f",
+  "deployment": "Cloudflare Pages check completed successfully; canonical live PDF HTTP200, application/pdf and exact byte comparison passed",
+  "reviews": "reviews/abstract-20261130",
+  "sourceFindingsAndReadingLimits": [
+    "reviews/abstract-20261130/reviewer-1.md",
+    "reviews/abstract-20261130/reviewer-2.md"
+  ]
+}
