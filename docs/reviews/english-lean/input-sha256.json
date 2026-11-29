@@ -1,0 +1,8 @@
+{
+  "english/mixed-hom-vector-spaces.tex": "3f9456b85da3fc6c5c82b798f2298c52013007c30b325cb8b04796aeb5273e2b",
+  "english/mixed-hom-vector-spaces.pdf": "0ef1b3a23aee863993465fb4d7fb65c2a8149c82c2199631b72be04e2f04c7bd",
+  "StandaloneWreathMixedHom.lean": "013c974552d57d3b6f0026fd56c6fb92c5f7abf96672cf6af2c3709b48ba284c",
+  "submission/StatementCandidate.lean": "04c4b09619eb1952e84738332b68bead7096e36018afe11c1824476bc36eea98",
+  "submission/ProofCandidate.lean": "58f0ad66e8d0af5bf10e832627ee2a35ab3e958316e03668b64aa1c13322e99e",
+  "compat/native4.36/StandaloneWreathMixedHom.lean": "2f6410c42e7e25df841c0c5cc426431da438e01fa2636691757b11aa69fea7b8"
+}

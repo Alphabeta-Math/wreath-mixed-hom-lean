@@ -1,6 +1,6 @@
 Mixed-Hom English / Lean prerequisite ledger
 
-Final standalone snapshot, 30 November 2026. All important vector-space label/quotient/basis/formula/dimension endpoints below compile on the stated actual tensor model. No native workflow acceptance, novelty certification or site submission is asserted. There is one underlying catalogue target, zero qualifying submissions, and no claim to solve the full category-presentation programme.
+Current standalone ledger, 30 November 2026. All important vector-space label/quotient/basis/formula/dimension endpoints below compile on the stated actual tensor model. The selected mixed-Hom question is the scope of draft statement PR https://github.com/lefttosolve2/open-math-agents/pull/99806; the complete companion proof is prepared separately. This ledger records the vector-space result and its suppliers.
 
 2. lem:cosets: Recursive left/right coset representatives are complete and unique, and have exact quotient cardinality.
 Status: compiled actual quotient classification plus label-cardinality bridge.
@@ -15,8 +15,8 @@ Lean: WreathTowerDoubleCosets.towerDoubleCosetEquiv, WreathTowerDoubleCosets.dou
 4. lem:classes: Whole-group conjugacy classes have Sym2(previous labels) plus previous labels; recursive labels correspond to actual conjugacy classes.
 Status: compiled actual equivalences.
 Assumptions: Arbitrary Group H for rank-one wreath classification; recursive tower n natural for actualConjLabels.
-Lean: WreathConjugacy.wreathConjClassesEquiv, WreathConjugacyLabels.actualConjLabels, WreathMixedHom.c_eq_conjClasses, WreathTowerClasses.c_zero, WreathTowerClasses.c_step.
-Scope: The additional class-card recurrence c_(n+1)=c_n(c_n+3)/2 is compiled in a parallel legacy-name environment; its exact immediate constants are separately extracted in mixed-class-declaration-dependencies.json. It is not co-imported with native declarations sharing names.
+Lean: WreathConjugacy.wreathConjClassesEquiv, WreathConjugacy.wreath_class_card, WreathConjugacyLabels.actualConjLabels, WreathMixedHom.c_eq_conjClasses.
+Scope: c_0=1 unfolds from WreathTreeMixed.c and WreathTreeMixed.ConjLabels. The exact recurrence c_(n+1)=c_n(c_n+3)/2 follows from wreath_class_card (the equivalent choose(c_n+1,2)+c_n count), c_eq_conjClasses and elementary arithmetic. Three independent reviewers checked this exact specialization against the current compiled standalone library; reproducible Lean checks are saved in docs/reviews/english-lean/evidence/reviewer-1.lean, reviewer-2.lean and reviewer-3.lean. No external legacy declaration is needed.
 
 5. lem:partial: Partial conjugation orbits have the prescribed even/odd recursive labels; normalized odd representative has coordinates(recursiveCosetRep,b;swap); cardinality F=P(c+2^d−1).
 Status: compiled unconditional actual orbit classifier, normalized reps and count.

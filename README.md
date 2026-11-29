@@ -7,6 +7,7 @@ English and Lean proofs of the mixed induction–restriction **bimodule Hom-spac
 - **[Read the PDF](english/mixed-hom-vector-spaces.pdf)**
 - **[LaTeX source](english/mixed-hom-vector-spaces.tex)**
 - [Prerequisites and English–Lean correspondence](docs/prerequisites.txt)
+- [Three independent English–Lean translation reviews](docs/reviews/english-lean)
 
 The proof gives recursive basis labels, explicit maps on every pure tensor, and a closed dimension formula. Let $A_0=1$, $A_{j+1}=A_j\wr C_2$, with the first-branch embeddings, and set
 
