@@ -14,7 +14,7 @@ $$B_p=\mathbb C[A_m]\otimes_{\mathbb C[A_p]}\mathbb C[A_n].$$
 
 For $p,q\leq\min(m,n)$, write $N_j=|A_j|$, $c_j$ for the number of conjugacy classes, and $P(a,b)=\prod_{j=a}^{b-1}N_j$. Then
 
-$$\dim\operatorname{Hom}(B_p,B_q)=\frac{N_mN_n}{N_pN_q}+(c_{\min(p,q)}-1)P(p,m)P(q,n).$$
+$$\dim \mathrm{Hom}(B_p,B_q)=\frac{N_mN_n}{N_pN_q}+(c_{\min(p,q)}-1)P(p,m)P(q,n).$$
 
 The English proof specifies the actual basis maps, not just their number. This repository addresses the selected mixed-Hom question; it does not claim a presentation or equivalence for the entire category in the paper.
 
