@@ -1,0 +1,38 @@
+{
+  "native_source_sha256": "2f6410c42e7e25df841c0c5cc426431da438e01fa2636691757b11aa69fea7b8",
+  "compat_source_sha256": "013c974552d57d3b6f0026fd56c6fb92c5f7abf96672cf6af2c3709b48ba284c",
+  "base_import_only_sha256": "10989eda590c8fddb345a432b2332baa782434c376c0f895e6ce1a1d87913421",
+  "import_adaptation": "Removed redundant Mathlib.Data.Sym.Sym2.Card; Mathlib.Data.Sym.Card retained",
+  "exact_API_substitutions": [
+    {
+      "from": "Finsupp.mapDomain_apply_of_injective",
+      "to": "Finsupp.mapDomain_apply",
+      "occurrences": 1
+    },
+    {
+      "from": "DoubleCoset.eq''.mpr",
+      "to": "(DoubleCoset.eq'' _ _).mpr",
+      "occurrences": 1
+    },
+    {
+      "from": "DoubleCoset.eq''.mp",
+      "to": "(DoubleCoset.eq'' _ _).mp",
+      "occurrences": 1
+    },
+    {
+      "from": "ite_eq_right",
+      "to": "if_neg",
+      "occurrences": 3
+    },
+    {
+      "from": "ite_eq_left",
+      "to": "if_pos",
+      "occurrences": 3
+    }
+  ],
+  "mathematical_statements_changed": false,
+  "mathematical_arguments_changed": false,
+  "identical_source_claim": false,
+  "root_authorization": "Exact old API substitutions explicitly authorized; native export must remain untouched",
+  "old_mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

@@ -1,0 +1,9 @@
+Mixed induction--restriction Hom spaces in the binary wreath tower
+Project attribution: Alphabeta-Math
+
+The user authorized release of this proof bundle under Apache License 2.0.
+Exact original source comments, attribution, source locations and hashes are
+retained in the provenance archive and dependency manifest.
+
+The proof uses Mathlib as a separately pinned dependency. Mathlib caches and
+compiled objects are not included in this bundle; its own license applies.

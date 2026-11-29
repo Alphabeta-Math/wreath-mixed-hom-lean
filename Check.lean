@@ -1,0 +1,29 @@
+import StandaloneWreathMixedHom
+
+#check WreathHomBridge.algebraBalancedTensor_equiv
+#check WreathHomBridge.ind_rightAlgebra
+#check WreathHomBridge.res_leftAlgebra
+#check WreathHomBridge.actualFullAverageBasis_pure
+#check WreathTowerMixedQuotient.mixedQuotientEquiv
+#check WreathTowerMixedQuotient.mixedRepresentative_spec
+#check WreathPartialLabels.partialRep_spec
+#check WreathMixedHomBasis
+#check WreathMixedHom.dimension_rational
+#check WreathMixedHom.c_eq_conjClasses
+#check WreathMixedHomAverageBasis
+#check MixedAverageInvariant
+#check WreathMixedHom.averageBasis_pure
+
+#print axioms WreathHomBridge.algebraBalancedTensor_equiv
+#print axioms WreathHomBridge.ind_rightAlgebra
+#print axioms WreathHomBridge.res_leftAlgebra
+#print axioms WreathHomBridge.actualFullAverageBasis_pure
+#print axioms WreathTowerMixedQuotient.mixedQuotientEquiv
+#print axioms WreathTowerMixedQuotient.mixedRepresentative_spec
+#print axioms WreathPartialLabels.partialRep_spec
+#print axioms WreathMixedHomBasis
+#print axioms WreathMixedHom.dimension_rational
+#print axioms WreathMixedHom.c_eq_conjClasses
+#print axioms WreathMixedHomAverageBasis
+#print axioms MixedAverageInvariant
+#print axioms WreathMixedHom.averageBasis_pure

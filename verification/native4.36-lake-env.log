@@ -1,0 +1,190 @@
+warning: mathlib: repository has local changes:
+  /home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/agents/finite-tests/bundle-lake-tests/native4.36/.lake/packages/mathlib
+warning: plausible: repository has local changes:
+  /home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/agents/finite-tests/bundle-lake-tests/native4.36/.lake/packages/plausible
+warning: LeanSearchClient: repository has local changes:
+  /home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/agents/finite-tests/bundle-lake-tests/native4.36/.lake/packages/LeanSearchClient
+warning: importGraph: repository has local changes:
+  /home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/agents/finite-tests/bundle-lake-tests/native4.36/.lake/packages/importGraph
+warning: proofwidgets: repository has local changes:
+  /home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/agents/finite-tests/bundle-lake-tests/native4.36/.lake/packages/proofwidgets
+warning: aesop: repository has local changes:
+  /home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/agents/finite-tests/bundle-lake-tests/native4.36/.lake/packages/aesop
+warning: Qq: repository has local changes:
+  /home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/agents/finite-tests/bundle-lake-tests/native4.36/.lake/packages/Qq
+warning: batteries: repository has local changes:
+  /home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/agents/finite-tests/bundle-lake-tests/native4.36/.lake/packages/batteries
+warning: Cli: repository has local changes:
+  /home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/agents/finite-tests/bundle-lake-tests/native4.36/.lake/packages/Cli
+StandaloneWreathMixedHom.lean:1879:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+StandaloneWreathMixedHom.lean:1910:0: warning: automatically included section variable(s) unused in theorem `MixedAverageBasis.stabilizer_cast_ne_zero`:
+  [Finite (target qG qH).carrier]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite (target qG qH).carrier] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StandaloneWreathMixedHom.lean:3382:6: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [mul_inv_rev, mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+StandaloneWreathMixedHom.lean:3822:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+StandaloneWreathMixedHom.lean:4731:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+StandaloneWreathMixedHom.lean:4753:0: warning: automatically included section variable(s) unused in theorem `MixedAverageBasis.fullAverage_of_related`:
+  [Finite (target qG qH).carrier]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Finite (target qG qH).carrier] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'WreathHomBridge.algebraBalancedTensor_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WreathHomBridge.ind_rightAlgebra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WreathHomBridge.res_leftAlgebra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WreathHomBridge.actualFullAverageBasis_pure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WreathTowerMixedQuotient.mixedQuotientEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WreathTowerMixedQuotient.mixedRepresentative_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WreathPartialLabels.partialRep_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WreathMixedHomBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WreathMixedHom.dimension_rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WreathMixedHom.c_eq_conjClasses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WreathMixedHomAverageBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedAverageInvariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WreathMixedHom.averageBasis_pure' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: mathlib: repository has local changes:
+  /home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/agents/finite-tests/bundle-lake-tests/native4.36/.lake/packages/mathlib
+warning: plausible: repository has local changes:
+  /home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/agents/finite-tests/bundle-lake-tests/native4.36/.lake/packages/plausible
+warning: LeanSearchClient: repository has local changes:
+  /home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/agents/finite-tests/bundle-lake-tests/native4.36/.lake/packages/LeanSearchClient
+warning: importGraph: repository has local changes:
+  /home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/agents/finite-tests/bundle-lake-tests/native4.36/.lake/packages/importGraph
+warning: proofwidgets: repository has local changes:
+  /home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/agents/finite-tests/bundle-lake-tests/native4.36/.lake/packages/proofwidgets
+warning: aesop: repository has local changes:
+  /home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/agents/finite-tests/bundle-lake-tests/native4.36/.lake/packages/aesop
+warning: Qq: repository has local changes:
+  /home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/agents/finite-tests/bundle-lake-tests/native4.36/.lake/packages/Qq
+warning: batteries: repository has local changes:
+  /home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/agents/finite-tests/bundle-lake-tests/native4.36/.lake/packages/batteries
+warning: Cli: repository has local changes:
+  /home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/agents/finite-tests/bundle-lake-tests/native4.36/.lake/packages/Cli
+WreathHomBridge.algebraBalancedTensor_equiv.{u, v} {K H J : Type u} [Group K] [Group H] [Group J] (R : Type v)
+  [CommRing R] (X : MackeyDiagrams.Biset K H) (Y : MackeyDiagrams.Biset H J) :
+  ∃ e,
+    ∀ (x : X.carrier →₀ R) (y : Y.carrier →₀ R),
+      e (WreathHomBridge.tensorPure R X Y x y) = ((MackeyDiagrams.Biset.pairLinear R X Y) x) y
+WreathHomBridge.ind_rightAlgebra.{u, v} {P G : Type u} [Group P] [Group G] (R : Type v) [CommRing R] (a : P →* G)
+  (r : MonoidAlgebra R P) (x : MonoidAlgebra R G) :
+  WreathHomBridge.rightAlgebra R (WreathTreeMixed.indBiset a) r x.coeff =
+    (x * (MonoidAlgebra.mapDomainAlgHom R R a) r).coeff
+WreathHomBridge.res_leftAlgebra.{u, v} {P H : Type u} [Group P] [Group H] (R : Type v) [CommRing R] (b : P →* H)
+  (r : MonoidAlgebra R P) (y : MonoidAlgebra R H) :
+  WreathHomBridge.leftAlgebra R (WreathTreeMixed.resBiset b) r y.coeff =
+    ((MonoidAlgebra.mapDomainAlgHom R R b) r * y).coeff
+WreathHomBridge.actualFullAverageBasis_pure.{u, v, u_1} {P Q G H : Type u} [Group P] [Group Q] [Group G] [Group H]
+  (pG : P →* G) (pH : P →* H) (qG : Q →* G) (qH : Q →* H) {k : Type v} [Field k] [CharZero k] [Fintype P]
+  [Finite (MixedBalancedQuotient.target qG qH).carrier] {L : Type u_1}
+  (e : L ≃ Quotient (MixedOrbitSlice.relation pG pH qG qH)) (rep : L → G × H) (hrep : ∀ (l : L), ⟦rep l⟧ = e l) (l : L)
+  (g : G) (h : H) :
+  (WreathHomBridge.tensorEquiv k (WreathTreeMixed.indBiset qG) (WreathTreeMixed.resBiset qH))
+      (↑((WreathHomBridge.actualFullAverageBasis pG pH qG qH e rep) l)
+        (WreathHomBridge.tensorPure k (WreathTreeMixed.indBiset pG) (WreathTreeMixed.resBiset pH) (Finsupp.single g 1)
+          (Finsupp.single h 1))) =
+    ∑ p, Finsupp.single (MixedBalancedQuotient.pair qG qH (g * pG p * (rep l).1, (rep l).2 * (pH p)⁻¹ * h)) 1
+WreathTowerMixedQuotient.mixedQuotientEquiv (m n p q : ℕ) (hpm : p ≤ m) (hpn : p ≤ n) (hqm : q ≤ m) (hqn : q ≤ n) :
+  WreathTreeMixed.MixedLabels m n p q ≃
+    Quotient
+      (MixedOrbitSlice.relation (WreathTreeMixed.towerInclusion hpm) (WreathTreeMixed.towerInclusion hpn)
+        (WreathTreeMixed.towerInclusion hqm) (WreathTreeMixed.towerInclusion hqn))
+WreathTowerMixedQuotient.mixedRepresentative_spec (m n p q : ℕ) (hpm : p ≤ m) (hpn : p ≤ n) (hqm : q ≤ m) (hqn : q ≤ n)
+  (l : WreathTreeMixed.MixedLabels m n p q) :
+  ⟦WreathTowerMixedQuotient.mixedRepresentative m n p q hpm hpn hqm hqn l⟧ =
+    (WreathTowerMixedQuotient.mixedQuotientEquiv m n p q hpm hpn hqm hqn) l
+WreathPartialLabels.partialRep_spec (s d : ℕ) (l : WreathTreeMixed.PartialConjLabels s d) :
+  (WreathPartialLabels.partialLabelsEquiv s d) (Quotient.mk'' (WreathPartialLabels.partialRep s d l)) = l
+WreathMixedHomBasis.{u_1} (k : Type u_1) [Field k] (m n p q : ℕ) (hpm : p ≤ m) (hpn : p ≤ n) (hqm : q ≤ m)
+  (hqn : q ≤ n) :
+  Nonempty (Module.Basis (WreathTreeMixed.MixedLabels m n p q) k ↥(WreathMixedHom.Hom k m n p q hpm hpn hqm hqn)) ∧
+    Module.finrank k ↥(WreathMixedHom.Hom k m n p q hpm hpn hqm hqn) =
+      WreathTreeMixed.N m * WreathTreeMixed.N n / (WreathTreeMixed.N p * WreathTreeMixed.N q) +
+        (WreathTreeMixed.c (min p q) - 1) * WreathTreeMixed.P p m * WreathTreeMixed.P q n
+WreathMixedHom.dimension_rational.{u_1} (k : Type u_1) [Field k] (m n p q : ℕ) (hpm : p ≤ m) (hpn : p ≤ n) (hqm : q ≤ m)
+  (hqn : q ≤ n) :
+  ↑(Module.finrank k ↥(WreathMixedHom.Hom k m n p q hpm hpn hqm hqn)) =
+    ↑(WreathTreeMixed.N m * WreathTreeMixed.N n) / ↑(WreathTreeMixed.N p * WreathTreeMixed.N q) *
+      (1 + ↑(WreathTreeMixed.c (min p q) - 1) / 2 ^ (m + n - p - q))
+WreathMixedHom.c_eq_conjClasses (n : ℕ) : WreathTreeMixed.c n = Nat.card (ConjClasses (WreathTreeMixed.A n))
+WreathMixedHomAverageBasis.{u_1} (k : Type u_1) [Field k] [CharZero k] (m n p q : ℕ) (hpm : p ≤ m) (hpn : p ≤ n)
+  (hqm : q ≤ m) (hqn : q ≤ n) :
+  ∃ b,
+    ∀ (l : WreathTreeMixed.MixedLabels m n p q) (g : WreathTreeMixed.A m) (h : WreathTreeMixed.A n),
+      (WreathHomBridge.tensorEquiv k (WreathTreeMixed.indBiset (WreathTreeMixed.towerInclusion hqm))
+            (WreathTreeMixed.resBiset (WreathTreeMixed.towerInclusion hqn)))
+          (↑(b l)
+            (WreathHomBridge.tensorPure k (WreathTreeMixed.indBiset (WreathTreeMixed.towerInclusion hpm))
+              (WreathTreeMixed.resBiset (WreathTreeMixed.towerInclusion hpn)) (Finsupp.single g 1)
+              (Finsupp.single h 1))) =
+        ∑ a,
+          Finsupp.single
+            (MixedBalancedQuotient.pair (WreathTreeMixed.towerInclusion hqm) (WreathTreeMixed.towerInclusion hqn)
+              (g * (WreathTreeMixed.towerInclusion hpm) a *
+                  (WreathTowerMixedQuotient.mixedRepresentative m n p q hpm hpn hqm hqn l).1,
+                (WreathTowerMixedQuotient.mixedRepresentative m n p q hpm hpn hqm hqn l).2 *
+                    ((WreathTreeMixed.towerInclusion hpn) a)⁻¹ *
+                  h))
+            1
+MixedAverageInvariant.{uMixed, vMixed} {P Q G H : Type uMixed} [Group P] [Group Q] [Group G] [Group H] (pG : P →* G)
+  (pH : P →* H) (qG : Q →* G) (qH : Q →* H) (R : Type vMixed) [CommRing R] [Fintype P]
+  [Finite (MixedBalancedQuotient.target qG qH).carrier] (x y : G × H) (h : (MixedOrbitSlice.relation pG pH qG qH) x y) :
+  MixedAverageBasis.fullAverage pG pH qG qH R x = MixedAverageBasis.fullAverage pG pH qG qH R y
+WreathMixedHom.averageBasis_pure.{u_1} (k : Type u_1) [Field k] [CharZero k] (m n p q : ℕ) (hpm : p ≤ m) (hpn : p ≤ n)
+  (hqm : q ≤ m) (hqn : q ≤ n) (l : WreathTreeMixed.MixedLabels m n p q) (g : WreathTreeMixed.A m)
+  (h : WreathTreeMixed.A n) :
+  (WreathHomBridge.tensorEquiv k (WreathTreeMixed.indBiset (WreathTreeMixed.towerInclusion hqm))
+        (WreathTreeMixed.resBiset (WreathTreeMixed.towerInclusion hqn)))
+      (↑((WreathMixedHom.averageBasis k m n p q hpm hpn hqm hqn) l)
+        (WreathHomBridge.tensorPure k (WreathTreeMixed.indBiset (WreathTreeMixed.towerInclusion hpm))
+          (WreathTreeMixed.resBiset (WreathTreeMixed.towerInclusion hpn)) (Finsupp.single g 1) (Finsupp.single h 1))) =
+    ∑ a,
+      Finsupp.single
+        (MixedBalancedQuotient.pair (WreathTreeMixed.towerInclusion hqm) (WreathTreeMixed.towerInclusion hqn)
+          (g * (WreathTreeMixed.towerInclusion hpm) a *
+              (WreathTowerMixedQuotient.mixedRepresentative m n p q hpm hpn hqm hqn l).1,
+            (WreathTowerMixedQuotient.mixedRepresentative m n p q hpm hpn hqm hqn l).2 *
+                ((WreathTreeMixed.towerInclusion hpn) a)⁻¹ *
+              h))
+        1
+'WreathHomBridge.algebraBalancedTensor_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WreathHomBridge.ind_rightAlgebra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WreathHomBridge.res_leftAlgebra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WreathHomBridge.actualFullAverageBasis_pure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WreathTowerMixedQuotient.mixedQuotientEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WreathTowerMixedQuotient.mixedRepresentative_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WreathPartialLabels.partialRep_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WreathMixedHomBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WreathMixedHom.dimension_rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WreathMixedHom.c_eq_conjClasses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WreathMixedHomAverageBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedAverageInvariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WreathMixedHom.averageBasis_pure' depends on axioms: [propext, Classical.choice, Quot.sound]

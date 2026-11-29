@@ -1,0 +1,56 @@
+{
+  "scope": "one completed mixed-Hom result; source-only readiness bundle",
+  "readiness": "portable native and site proof/import checks passed; root owns review/submission",
+  "project_attribution": "Alphabeta-Math",
+  "license": "Apache-2.0, user-authorized",
+  "complete_category_claim": false,
+  "higher_D_experiments": "stopped; not shipped",
+  "projects": {
+    "native4.36": {
+      "exit_code": 0,
+      "source_sha256": "2f6410c42e7e25df841c0c5cc426431da438e01fa2636691757b11aa69fea7b8",
+      "mathlib_rev": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9",
+      "audit_count": 13,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "portable_commands": [
+        "lake env lean -o .lake/build/lib/lean/StandaloneWreathMixedHom.olean StandaloneWreathMixedHom.lean",
+        "lake env lean Check.lean"
+      ],
+      "fixture_shipped": false,
+      "dependency_download_or_rebuild": false
+    },
+    "site4.33": {
+      "exit_code": 0,
+      "source_sha256": "013c974552d57d3b6f0026fd56c6fb92c5f7abf96672cf6af2c3709b48ba284c",
+      "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "audit_count": 13,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "portable_commands": [
+        "lake env lean -o .lake/build/lib/lean/StandaloneWreathMixedHom.olean StandaloneWreathMixedHom.lean",
+        "lake env lean Check.lean"
+      ],
+      "fixture_shipped": false,
+      "dependency_download_or_rebuild": false
+    }
+  },
+  "public_type_exports": "All13 accepted declarations imported publicly by Check.lean in both versions",
+  "prerequisite_source_segments": 35,
+  "mathlib_imports": 22,
+  "english_artifacts": {
+    "pdf": "english/mixed-hom-vector-spaces.pdf",
+    "tex": "english/mixed-hom-vector-spaces.tex",
+    "pdf_sha256": "9abf0ebf07bcaf94526b2c20c41c0a2960b4ea5427e06ffff52144abd521c6de",
+    "tex_sha256": "a91802014b968b0df6456e9350d93049136acd977fc69c31b513411573130d7f"
+  },
+  "no_shipped_caches_or_compiled_objects": true,
+  "no_private_absolute_runtime_dependencies": true,
+  "PR_or_submission_claim": false
+}

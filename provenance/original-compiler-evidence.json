@@ -1,0 +1,291 @@
+{
+  "status": "complete full export accepted on native4.36 and API-compatible pinned site4.33, including downstream imports",
+  "toolchain": "leanprover/lean4:v4.36.0-rc2",
+  "mathlib_package": {
+    "url": "https://github.com/leanprover-community/mathlib4.git",
+    "rev": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9"
+  },
+  "export_sha256": "2f6410c42e7e25df841c0c5cc426431da438e01fa2636691757b11aa69fea7b8",
+  "source_segments": 35,
+  "export_lines": 4789,
+  "mathlib_import_count": 22,
+  "source_stability": "All five root-notified final source hashes verified before final snapshot; full per-source digests in manifest",
+  "root_final_hashes": {
+    "TowerMixedQuotient": "bcd0fbad22517b7ac353bdef9025de3fa7f598fb3c7ca7d8e8179c554a246d47",
+    "WreathProofs.WreathMixedHomBasis": "b2d165d23e3abf8888d2f888cc0ed83d91515f57c499c4f98c466fdb75374ae6",
+    "WreathProofs.WreathMixedHomAverageBasis": "4de5cb5eaf9d3ce182b962e582e1ca924fe9d31fea9bacff625c8d1468940c99",
+    "TensorFullAverageBasis": "d64834d5e2fc6427aea99875955ed6d14d65308c8dc6c6561885b42ee7b76908",
+    "WreathProofs.MixedAverageInvariant": "0f5e33cba43d0242c0bf731d90f8be43b5f0f6f610be553ea509e875bb930ec3"
+  },
+  "native_build": {
+    "command": "bash standalonefull/check.sh > standalonefull/compile.log 2>&1",
+    "exit_code": 0,
+    "LEAN_PATH": [
+      "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/packages/LeanSearchClient/.lake/build/lib/lean",
+      "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/packages/Qq/.lake/build/lib/lean",
+      "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/packages/aesop/.lake/build/lib/lean",
+      "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/packages/batteries/.lake/build/lib/lean",
+      "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/packages/importGraph/.lake/build/lib/lean",
+      "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/packages/mathlib/.lake/build/lib/lean",
+      "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/packages/plausible/.lake/build/lib/lean",
+      "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/.lake/packages/proofwidgets/.lake/build/lib/lean"
+    ],
+    "owner_root_agent_proof_olean_dirs_exposed": false
+  },
+  "independent_native_import": {
+    "command": "bash standalonefull/check-import.sh > standalonefull/import-check.log 2>&1",
+    "exit_code": 0,
+    "additional_LEAN_PATH": [
+      "/home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/agents/finite-tests/standalonefull"
+    ],
+    "imports": [
+      "StandaloneWreathMixedHom"
+    ]
+  },
+  "axiom_audits": {
+    "WreathHomBridge.algebraBalancedTensor_equiv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WreathHomBridge.ind_rightAlgebra": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WreathHomBridge.res_leftAlgebra": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WreathHomBridge.actualFullAverageBasis_pure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WreathTowerMixedQuotient.mixedQuotientEquiv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WreathTowerMixedQuotient.mixedRepresentative_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WreathPartialLabels.partialRep_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WreathMixedHomBasis": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WreathMixedHom.dimension_rational": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WreathMixedHom.c_eq_conjClasses": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WreathMixedHomAverageBasis": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MixedAverageInvariant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WreathMixedHom.averageBasis_pure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sorryAx": false,
+  "classification_assumed": false,
+  "old4_33_attempt": {
+    "command": "bash standalonefull/check-433.sh > standalonefull/compat433-check.log 2>&1",
+    "toolchain": "Lean4.33.1",
+    "cached_mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "exit_code": 1,
+    "failure": "Mathlib/Data/Sym/Sym2/Card.olean does not exist",
+    "proof_elaboration_reached": false,
+    "same_source_sha256": "2f6410c42e7e25df841c0c5cc426431da438e01fa2636691757b11aa69fea7b8",
+    "native_olean_overwritten": false
+  },
+  "earlier_full_attempt": {
+    "exit_code": 1,
+    "failure": "Audit-only unknown constant WreathMixedHomAverageBasisPure; removed misspelled audit, no proof-body edit",
+    "retained_log": "compile-attempt1.log"
+  },
+  "mathematical_source_changes": false,
+  "upstream_rebuild": false,
+  "lake_invoked": false,
+  "site_registration": false,
+  "PR_created": false,
+  "eligibility_or_credit_claim": false,
+  "sha256": {
+    "StandaloneWreathMixedHom.lean": "2f6410c42e7e25df841c0c5cc426431da438e01fa2636691757b11aa69fea7b8",
+    "StandaloneWreathMixedHom.olean": "ec2ed6c9368d7977757eccc17090ac6cb58ea5f3add89b1219bbe47c7eff6c48",
+    "dependency-manifest.json": "e03f031e9c1e609966d06857d219a4f68cc1bb53d1ffbea7129099e9d985c921",
+    "config.json": "75b734b4e3502c4ed4ab87a59d86462e9d8e5b65f5e2c22a767a9a05f0370563",
+    "compile.log": "df6941221fed211a51e8466100ff39ac6184da0c9d74f23526af43c55614723d",
+    "compile-attempt1.log": "5d5f2bcf1f687b74ffaafbf9613f068ac458463bf6ee59e38850147f4ff49b4c",
+    "ImportSmoke.lean": "a0ec2e9a6a57e6cff631db19314de040b009256577af92d2dbcdca94d82532c2",
+    "ImportSmoke.olean": "6fcd9c59b94feaad196fd9dbb6ca0137c4809146981c614fc7fcb1cea0cc8fca",
+    "import-check.log": "460d857d6058eef096222092815d063cb0c7dcfef1ffe579f46d0bff1872d45c",
+    "check.sh": "047bd58e5f53dc7617ca28dfbf94da67a773dc3bdb094468dad25d053b0b644f",
+    "check-import.sh": "cfa665e0952f83d1e09461efa75c42f5f40553ea2553f4629677dd43e83a14fd",
+    "check-433.sh": "19c4831eda2bd881253d51e887c0da09c6a67c89750d19f2b35091aaf5612910",
+    "compat433-check.log": "501bf9ecf1d65701a15a303e85225f24a3ab559167cc1484f9e0cd1b649606f8",
+    "lakefile.toml": "ad996279984eb69f269b2ab3bbf775166b92304de6a3d0d516d9895140a3af7c",
+    "lean-toolchain": "11c697aebe5b539d74f5069e497a588e7dfab1c4eeb74313f28357e351c55ca3",
+    "README.md": "c35e58b667ef9de68a965fc468c9cf424471d6db347e2ee338ee26f9128f9187",
+    "check-433-adapted.sh": "364d93b2d2cabafb2b58bd9fa6e7f95eb981c25cb6bb220a5091b4621f2bf4a6",
+    "compat433/StandaloneWreathMixedHom.lean": "013c974552d57d3b6f0026fd56c6fb92c5f7abf96672cf6af2c3709b48ba284c",
+    "compat433/import-adaptation.json": "088dc23bde0f1f8d1389b156a46f62c095ec1eb780f043d4b7f603399b926101",
+    "compat433-adapted-check.log": "d1de691b37096e6f2885be7dcea53668c6c6f01cde9416128c0e7c1286faca13",
+    "compat433/API-adaptation.json": "f4a052f1705486e5941444fc27e3d15c538428281f25abb1c4ef9cd4b8af9702",
+    "compat433/native-to-433.diff": "abf6611b25a5c49305c1ac970f8ed514d440412cf77f055870885390cd8127e3",
+    "compat433/StandaloneWreathMixedHom.olean": "bba75d6512d4bfe425d255940a650f6a9f47bd28964191a969e827120f4f54b1",
+    "compat433/ImportSmoke.lean": "a0ec2e9a6a57e6cff631db19314de040b009256577af92d2dbcdca94d82532c2",
+    "compat433/ImportSmoke.olean": "560f698c91dca37fbb9291701e0c1c7cec546b87ac299a762834b81e039e04bd",
+    "compat433-final-check.log": "4f9b89d05a061efb790447105dac9139de8420b39d23a55baf9f20df67b780b9",
+    "compat433-import-check.log": "460d857d6058eef096222092815d063cb0c7dcfef1ffe579f46d0bff1872d45c",
+    "check-433-import.sh": "ad02558529a13781337ed9284052f7d93f3c239994cc97fbaafbb29a935dfeb7",
+    "compat433/lakefile.toml": "634bf6fd3333a245b2ba7ece21a31a52ff2e21ef64540cd31f4a06af52413115",
+    "compat433/lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+  },
+  "old4_33_import_only_adapted_attempt": {
+    "command": "bash standalonefull/check-433-adapted.sh > standalonefull/compat433-adapted-check.log 2>&1",
+    "exit_code": 1,
+    "source_sha256": "10989eda590c8fddb345a432b2332baa782434c376c0f895e6ce1a1d87913421",
+    "adaptation": "only removed redundant missing Mathlib.Data.Sym.Sym2.Card import",
+    "proof_and_declaration_bodies_changed": false,
+    "concrete_API_limits": [
+      "Finsupp.mapDomain_apply_of_injective -> old Finsupp.mapDomain_apply",
+      "ite_eq_left/right -> old if_pos/if_neg",
+      "DoubleCoset.eq'' requires explicit H,K in old source"
+    ],
+    "accepted_proof_evidence": false,
+    "native_source_untouched": true
+  },
+  "site4_33_accepted": {
+    "toolchain": "Lean4.33.1",
+    "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "compile_command": "bash standalonefull/check-433-adapted.sh > standalonefull/compat433-final-check.log 2>&1",
+    "build_exit_code": 0,
+    "import_command": "bash standalonefull/check-433-import.sh > standalonefull/compat433-import-check.log 2>&1",
+    "downstream_import_exit_code": 0,
+    "native_source_untouched": true,
+    "identical_source_claim": false,
+    "adapted_source_sha256": "013c974552d57d3b6f0026fd56c6fb92c5f7abf96672cf6af2c3709b48ba284c",
+    "declarations_or_math_statements_changed": false,
+    "math_arguments_changed": false,
+    "exact_API_changes": [
+      {
+        "from": "Finsupp.mapDomain_apply_of_injective",
+        "to": "Finsupp.mapDomain_apply",
+        "occurrences": 1
+      },
+      {
+        "from": "DoubleCoset.eq''.mpr",
+        "to": "(DoubleCoset.eq'' _ _).mpr",
+        "occurrences": 1
+      },
+      {
+        "from": "DoubleCoset.eq''.mp",
+        "to": "(DoubleCoset.eq'' _ _).mp",
+        "occurrences": 1
+      },
+      {
+        "from": "ite_eq_right",
+        "to": "if_neg",
+        "occurrences": 3
+      },
+      {
+        "from": "ite_eq_left",
+        "to": "if_pos",
+        "occurrences": 3
+      }
+    ],
+    "axiom_audits": {
+      "WreathHomBridge.algebraBalancedTensor_equiv": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "WreathHomBridge.ind_rightAlgebra": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "WreathHomBridge.res_leftAlgebra": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "WreathHomBridge.actualFullAverageBasis_pure": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "WreathTowerMixedQuotient.mixedQuotientEquiv": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "WreathTowerMixedQuotient.mixedRepresentative_spec": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "WreathPartialLabels.partialRep_spec": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "WreathMixedHomBasis": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "WreathMixedHom.dimension_rational": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "WreathMixedHom.c_eq_conjClasses": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "WreathMixedHomAverageBasis": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "MixedAverageInvariant": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "WreathMixedHom.averageBasis_pure": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "sorryAx": false,
+    "external_proof_olean_paths_exposed": false,
+    "upstream_rebuild_or_download": false
+  }
+}

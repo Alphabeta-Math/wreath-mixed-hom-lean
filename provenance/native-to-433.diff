@@ -1,0 +1,63 @@
+--- native4.36/StandaloneWreathMixedHom.lean
++++ compat4.33/StandaloneWreathMixedHom.lean
+@@ -5,7 +5,6 @@
+ import Mathlib.LinearAlgebra.Span.Basic
+ import Mathlib.GroupTheory.RegularWreathProduct
+ import Mathlib.Data.ZMod.Basic
+-import Mathlib.Data.Sym.Sym2.Card
+ import Mathlib.LinearAlgebra.Basis.Defs
+ import Mathlib.GroupTheory.DoubleCoset
+ import Mathlib.Tactic
+@@ -812,7 +811,7 @@
+ theorem actLinear_apply_act {R : Type*} [CommRing R] (g : K × H)
+     (w : Y.carrier →₀ R) (y : Y.carrier) :
+     Y.actLinear R g w (Y.act g y) = w y := by
+-  apply Finsupp.mapDomain_apply_of_injective
++  apply Finsupp.mapDomain_apply
+   intro a b h
+   simpa only [← Y.mul_act, inv_mul_cancel, Y.one_act] using congrArg (Y.act g⁻¹) h
+ 
+@@ -891,8 +890,8 @@
+     congrFun (Module.Basis.coe_ofEquivFun (coordinates R)) O
+   rw [hbase, LinearEquiv.apply_symm_apply, Pi.single_apply]
+   by_cases h : orbitOf z = O
+-  · rw [ite_eq_left h, ite_eq_left ((orbitOf_eq O z).mp h)]
+-  · rw [ite_eq_right h, ite_eq_right (fun hz => h ((orbitOf_eq O z).mpr hz))]
++  · rw [if_pos h, if_pos ((orbitOf_eq O z).mp h)]
++  · rw [if_neg h, if_neg (fun hz => h ((orbitOf_eq O z).mpr hz))]
+ 
+ end
+ end WreathHomBridge
+@@ -1104,7 +1103,7 @@
+ theorem second_double_coset {x y : G × H}
+     (h : (relation pG pH qG qH).r x y) :
+     DoubleCoset.mk qH.range pH.range x.2=DoubleCoset.mk qH.range pH.range y.2 := by
+-  apply DoubleCoset.eq''.mpr
++  apply (DoubleCoset.eq'' _ _).mpr
+   rw [DoubleCoset.rel_iff]
+   rcases h with ⟨p,q,hg,hh⟩
+   exact ⟨qH q,⟨q,rfl⟩,pH (p⁻¹),⟨p⁻¹,rfl⟩,by simpa using hh⟩
+@@ -1832,12 +1831,12 @@
+       Nat.cast_sum,Nat.cast_ite,Nat.cast_one,Nat.cast_zero]
+   rw [hc]
+   by_cases hz : ∃ p : P,p • y=z
+-  · rw [ite_eq_left hz,fiber_card y z hz]
++  · rw [if_pos hz,fiber_card y z hz]
+   · have he : (Finset.univ.filter (fun p : P=>p • y=z))=∅ := by
+       apply Finset.filter_eq_empty_iff.mpr
+       intro p _ hp
+       exact hz ⟨p,hp⟩
+-    rw [he,Finset.card_empty,Nat.cast_zero,ite_eq_right hz]
++    rw [he,Finset.card_empty,Nat.cast_zero,if_neg hz]
+ end FiniteActionAverage
+ 
+ namespace MixedAverageBasis
+@@ -3002,7 +3001,7 @@
+         (levelSub p (max p q+d) (by omega)) g := by
+     apply (towerDoubleCosetEquiv p q d).injective
+     exact doubleRep_spec p q d x
+-  exact ⟨x,DoubleCoset.rel_iff.mp (DoubleCoset.eq''.mp he)⟩
++  exact ⟨x,DoubleCoset.rel_iff.mp ((DoubleCoset.eq'' _ _).mp he)⟩
+ 
+ /-- English: Different recursive labels represent different actual double cosets. -/
+ theorem doubleRep_distinct (p q d : Nat)

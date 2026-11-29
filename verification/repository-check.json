@@ -1,0 +1,77 @@
+{
+  "project": "Alphabeta-Math/wreath-mixed-hom-lean",
+  "local_check": "bash check.sh",
+  "exit_code": 0,
+  "unique_public_axiom_audits": {
+    "WreathHomBridge.algebraBalancedTensor_equiv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WreathHomBridge.ind_rightAlgebra": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WreathHomBridge.res_leftAlgebra": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WreathHomBridge.actualFullAverageBasis_pure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WreathTowerMixedQuotient.mixedQuotientEquiv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WreathTowerMixedQuotient.mixedRepresentative_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WreathPartialLabels.partialRep_spec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WreathMixedHomBasis": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WreathMixedHom.dimension_rational": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WreathMixedHom.c_eq_conjClasses": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WreathMixedHomAverageBasis": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MixedAverageInvariant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "WreathMixedHom.averageBasis_pure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "mathlib_revision": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "lean": "4.33.1",
+  "dependencies": "Existing pinned caches used for this local check; excluded from Git.",
+  "english_pdf_sha256": "9abf0ebf07bcaf94526b2c20c41c0a2960b4ea5427e06ffff52144abd521c6de",
+  "english_tex_sha256": "a91802014b968b0df6456e9350d93049136acd977fc69c31b513411573130d7f"
+}

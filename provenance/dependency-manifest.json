@@ -1,0 +1,876 @@
+{
+  "status": "native4.36 and API-compatible site4.33 full exports and independent imports compiler-verified",
+  "toolchain": "leanprover/lean4:v4.36.0-rc2",
+  "mathlib_package": {
+    "url": "https://github.com/leanprover-community/mathlib4.git",
+    "rev": "65d730f7150f21fdfa32f3e73a3f549c1f96a0e9"
+  },
+  "output_module": "StandaloneWreathMixedHom",
+  "export_sha256": "2f6410c42e7e25df841c0c5cc426431da438e01fa2636691757b11aa69fea7b8",
+  "export_lines": 4789,
+  "module_order": [
+    "MackeyDiagrams.Embedding",
+    "MackeyDiagrams.Biset",
+    "MackeyDiagrams.Linear",
+    "MackeyDiagrams.Balanced",
+    "TreeMixedLabels",
+    "TreeMixedStatements",
+    "GenericOrbitalBasis",
+    "TransitiveHomInvariants",
+    "SpanHomInvariants",
+    "WreathProofs.MixedOrbitSlice",
+    "MixedBalancedQuotient",
+    "MixedSpanCoordinates",
+    "BalancedTensorBridge",
+    "TensorHomTransport",
+    "TensorSpanCoordinates",
+    "MixedAverageBasis",
+    "GroupAlgebraTensorCoordinates",
+    "TensorFullAverageBasis",
+    "WreathProofs.WreathCubicRelation",
+    "WreathProofs.WreathDoubleCosetRecursion",
+    "ResidualIntersection",
+    "TowerDoubleCosets",
+    "WreathProofs.WreathTowerNested",
+    "WreathProofs.MixedOrbitRepresentatives",
+    "WreathProofs.WreathMixedSlices",
+    "WreathProofs.WreathPartialConjugationOrbits",
+    "WreathProofs.WreathTowerEmbeddingAPI",
+    "WreathProofs.WreathConjugacyClasses",
+    "WreathProofs.WreathConjugacyLabels",
+    "WreathProofs.WreathPartialLabels",
+    "TowerMixedQuotient",
+    "TreeMixedCard",
+    "WreathProofs.WreathMixedHomBasis",
+    "WreathProofs.WreathMixedHomAverageBasis",
+    "WreathProofs.MixedAverageInvariant"
+  ],
+  "mathlib_imports": [
+    "Mathlib.GroupTheory.Subgroup.Centralizer",
+    "Mathlib.Tactic.Group",
+    "Mathlib.LinearAlgebra.BilinearMap",
+    "Mathlib.LinearAlgebra.Finsupp.LSum",
+    "Mathlib.LinearAlgebra.Span.Basic",
+    "Mathlib.GroupTheory.RegularWreathProduct",
+    "Mathlib.Data.ZMod.Basic",
+    "Mathlib.Data.Sym.Sym2.Card",
+    "Mathlib.LinearAlgebra.Basis.Defs",
+    "Mathlib.GroupTheory.DoubleCoset",
+    "Mathlib.Tactic",
+    "Mathlib.LinearAlgebra.Finsupp.Defs",
+    "Mathlib.LinearAlgebra.TensorProduct.Basic",
+    "Mathlib.LinearAlgebra.Quotient.Basic",
+    "Mathlib.Algebra.Module.Submodule.Equiv",
+    "Mathlib.GroupTheory.GroupAction.Quotient",
+    "Mathlib.LinearAlgebra.Basis.SMul",
+    "Mathlib.LinearAlgebra.TensorProduct.Map",
+    "Mathlib.Algebra.MonoidAlgebra.Basic",
+    "Mathlib.Data.Sym.Card",
+    "Mathlib.Algebra.Group.ConjFinite",
+    "Mathlib.LinearAlgebra.Dimension.Free"
+  ],
+  "sources": [
+    {
+      "module": "MackeyDiagrams.Embedding",
+      "origin": "owner",
+      "original_source": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/MackeyDiagrams/Embedding.lean",
+      "source_sha256": "aa3743ef693b2ba53a39bf55f97adcb03f9fc8330dce5203bab49b1f4a4566d5",
+      "snapshot": "sources/owner/MackeyDiagrams/Embedding.lean",
+      "mathlib_imports": [
+        "Mathlib.GroupTheory.Subgroup.Centralizer",
+        "Mathlib.Tactic.Group"
+      ],
+      "removed_local_imports": [],
+      "resolved_local_dependencies": [],
+      "removed_audit_commands": [],
+      "module_boundary_closures": []
+    },
+    {
+      "module": "MackeyDiagrams.Biset",
+      "origin": "owner",
+      "original_source": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/MackeyDiagrams/Biset.lean",
+      "source_sha256": "0e1469df7139a937f649a741281d0891588ec589df0b46bd122cb390b5f6b252",
+      "snapshot": "sources/owner/MackeyDiagrams/Biset.lean",
+      "mathlib_imports": [],
+      "removed_local_imports": [
+        "MackeyDiagrams.Embedding"
+      ],
+      "resolved_local_dependencies": [
+        "MackeyDiagrams.Embedding"
+      ],
+      "removed_audit_commands": [],
+      "module_boundary_closures": []
+    },
+    {
+      "module": "MackeyDiagrams.Linear",
+      "origin": "owner",
+      "original_source": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/MackeyDiagrams/Linear.lean",
+      "source_sha256": "9f22b655ebe182c336bd978ab77b26f639f504dfbd0fb2cce8f9b52f5f11413b",
+      "snapshot": "sources/owner/MackeyDiagrams/Linear.lean",
+      "mathlib_imports": [
+        "Mathlib.LinearAlgebra.BilinearMap",
+        "Mathlib.LinearAlgebra.Finsupp.LSum",
+        "Mathlib.LinearAlgebra.Span.Basic"
+      ],
+      "removed_local_imports": [
+        "MackeyDiagrams.Biset"
+      ],
+      "resolved_local_dependencies": [
+        "MackeyDiagrams.Biset"
+      ],
+      "removed_audit_commands": [],
+      "module_boundary_closures": []
+    },
+    {
+      "module": "MackeyDiagrams.Balanced",
+      "origin": "owner",
+      "original_source": "/home/lazyinspirit/Projects/mackey-bimodule-diagrams-lean/MackeyDiagrams/Balanced.lean",
+      "source_sha256": "c9bc152a75161903bbd1e32f5145c4c58d11398ae806b1ac426fe30dd228beb3",
+      "snapshot": "sources/owner/MackeyDiagrams/Balanced.lean",
+      "mathlib_imports": [],
+      "removed_local_imports": [
+        "MackeyDiagrams.Linear"
+      ],
+      "resolved_local_dependencies": [
+        "MackeyDiagrams.Linear"
+      ],
+      "removed_audit_commands": [],
+      "module_boundary_closures": []
+    },
+    {
+      "module": "TreeMixedLabels",
+      "origin": "connections",
+      "original_source": "/home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/agents/connections/TreeMixedLabels.lean",
+      "source_sha256": "d9ed4e9241507f410033ffe580197ec99fdf72c3c7746bd176006da2607a83d5",
+      "snapshot": "sources/connections/TreeMixedLabels.lean",
+      "mathlib_imports": [
+        "Mathlib.GroupTheory.RegularWreathProduct",
+        "Mathlib.Data.ZMod.Basic",
+        "Mathlib.Data.Sym.Sym2.Card"
+      ],
+      "removed_local_imports": [],
+      "resolved_local_dependencies": [],
+      "removed_audit_commands": [
+        "#print axioms mixedLabels_finite"
+      ],
+      "module_boundary_closures": []
+    },
+    {
+      "module": "TreeMixedStatements",
+      "origin": "connections",
+      "original_source": "/home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/agents/connections/TreeMixedStatements.lean",
+      "source_sha256": "6fbf5ef05123cfd95e137de04ca732331d08b8a5364bc86e026bdb7e6cc94dbf",
+      "snapshot": "sources/connections/TreeMixedStatements.lean",
+      "mathlib_imports": [
+        "Mathlib.LinearAlgebra.Basis.Defs"
+      ],
+      "removed_local_imports": [
+        "TreeMixedLabels",
+        "MackeyDiagrams.Linear"
+      ],
+      "resolved_local_dependencies": [
+        "TreeMixedLabels",
+        "MackeyDiagrams.Linear"
+      ],
+      "removed_audit_commands": [
+        "#print axioms TreeMixedBasisStatement"
+      ],
+      "module_boundary_closures": []
+    },
+    {
+      "module": "GenericOrbitalBasis",
+      "origin": "connections",
+      "original_source": "/home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/agents/connections/GenericOrbitalBasis.lean",
+      "source_sha256": "dfebc7e392d9b9c7cb7d49031946895864645f3bc0dbcd993eb15fe3466690c8",
+      "snapshot": "sources/connections/GenericOrbitalBasis.lean",
+      "mathlib_imports": [
+        "Mathlib.LinearAlgebra.Basis.Defs"
+      ],
+      "removed_local_imports": [
+        "MackeyDiagrams"
+      ],
+      "resolved_local_dependencies": [
+        "MackeyDiagrams.Linear"
+      ],
+      "removed_audit_commands": [
+        "#print axioms orbitalBasis",
+        "#print axioms orbitalBasis_entry"
+      ],
+      "module_boundary_closures": []
+    },
+    {
+      "module": "TransitiveHomInvariants",
+      "origin": "connections",
+      "original_source": "/home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/agents/connections/TransitiveHomInvariants.lean",
+      "source_sha256": "49fe84d01e6aecefc0ae47fef0418ad178f918ab9fc808abd851ba91a7619cb8",
+      "snapshot": "sources/connections/TransitiveHomInvariants.lean",
+      "mathlib_imports": [],
+      "removed_local_imports": [
+        "GenericOrbitalBasis"
+      ],
+      "resolved_local_dependencies": [
+        "GenericOrbitalBasis"
+      ],
+      "removed_audit_commands": [
+        "#print axioms transitiveHomInvariants"
+      ],
+      "module_boundary_closures": []
+    },
+    {
+      "module": "SpanHomInvariants",
+      "origin": "connections",
+      "original_source": "/home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/agents/connections/SpanHomInvariants.lean",
+      "source_sha256": "b8aa6cf612a90989f4f10459d7c0fd09a8e9de3c8ad0b86cb33823b2df592974",
+      "snapshot": "sources/connections/SpanHomInvariants.lean",
+      "mathlib_imports": [],
+      "removed_local_imports": [
+        "TreeMixedStatements",
+        "TransitiveHomInvariants"
+      ],
+      "resolved_local_dependencies": [
+        "TreeMixedStatements",
+        "TransitiveHomInvariants"
+      ],
+      "removed_audit_commands": [
+        "#print axioms span_stabilizer",
+        "#print axioms spanHomInvariants"
+      ],
+      "module_boundary_closures": []
+    },
+    {
+      "module": "WreathProofs.MixedOrbitSlice",
+      "origin": "root",
+      "original_source": "/home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/lean/WreathProofs/MixedOrbitSlice.lean",
+      "source_sha256": "eb580b1e84cb2d68793af8c9c0ea044de490520460b97bdde4e05422f0158e08",
+      "snapshot": "sources/root/WreathProofs/MixedOrbitSlice.lean",
+      "mathlib_imports": [
+        "Mathlib.GroupTheory.DoubleCoset",
+        "Mathlib.Tactic"
+      ],
+      "removed_local_imports": [],
+      "resolved_local_dependencies": [],
+      "removed_audit_commands": [],
+      "module_boundary_closures": [
+        "end"
+      ]
+    },
+    {
+      "module": "MixedBalancedQuotient",
+      "origin": "finite-tests",
+      "original_source": "/home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/agents/finite-tests/MixedBalancedQuotient.lean",
+      "source_sha256": "c26b2affa4fa7ab0113046c7dd45de4323bf21e45c91c9ed6b6d4135c7664d2a",
+      "snapshot": "sources/finite-tests/MixedBalancedQuotient.lean",
+      "mathlib_imports": [],
+      "removed_local_imports": [
+        "WreathProofs.MixedOrbitSlice",
+        "TreeMixedStatements"
+      ],
+      "resolved_local_dependencies": [
+        "WreathProofs.MixedOrbitSlice",
+        "TreeMixedStatements"
+      ],
+      "removed_audit_commands": [
+        "#print axioms pair_orbit_iff",
+        "#print axioms quotientEquiv"
+      ],
+      "module_boundary_closures": [
+        "end"
+      ]
+    },
+    {
+      "module": "MixedSpanCoordinates",
+      "origin": "finite-tests",
+      "original_source": "/home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/agents/finite-tests/MixedSpanCoordinates.lean",
+      "source_sha256": "c200870d4a406b07a11f4aa1be722e704fee3981f888c58b2ee19cf02b17037b",
+      "snapshot": "sources/finite-tests/MixedSpanCoordinates.lean",
+      "mathlib_imports": [
+        "Mathlib.LinearAlgebra.Finsupp.Defs",
+        "Mathlib.LinearAlgebra.Basis.Defs"
+      ],
+      "removed_local_imports": [
+        "MixedBalancedQuotient",
+        "SpanHomInvariants"
+      ],
+      "resolved_local_dependencies": [
+        "MixedBalancedQuotient",
+        "SpanHomInvariants"
+      ],
+      "removed_audit_commands": [
+        "#print axioms graphCoordinates",
+        "#print axioms spanCoordinates",
+        "#print axioms spanBasis",
+        "#print axioms spanBasis_entry"
+      ],
+      "module_boundary_closures": [
+        "end"
+      ]
+    },
+    {
+      "module": "BalancedTensorBridge",
+      "origin": "connections",
+      "original_source": "/home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/agents/connections/BalancedTensorBridge.lean",
+      "source_sha256": "7d49f80cd6f3b583bcf27d540243092e3e9a795a14fe19f51f2156b60cade81a",
+      "snapshot": "sources/connections/BalancedTensorBridge.lean",
+      "mathlib_imports": [
+        "Mathlib.LinearAlgebra.TensorProduct.Basic",
+        "Mathlib.LinearAlgebra.Quotient.Basic"
+      ],
+      "removed_local_imports": [
+        "MackeyDiagrams"
+      ],
+      "resolved_local_dependencies": [
+        "MackeyDiagrams.Balanced"
+      ],
+      "removed_audit_commands": [
+        "#print axioms algebraBalancedTensor_equiv",
+        "#print axioms tensorAction_pure"
+      ],
+      "module_boundary_closures": []
+    },
+    {
+      "module": "TensorHomTransport",
+      "origin": "connections",
+      "original_source": "/home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/agents/connections/TensorHomTransport.lean",
+      "source_sha256": "bcd2b80ab99416370bb29e87e8791633c5eb9bb915bae33e96329a1d6e5cee14",
+      "snapshot": "sources/connections/TensorHomTransport.lean",
+      "mathlib_imports": [
+        "Mathlib.Algebra.Module.Submodule.Equiv"
+      ],
+      "removed_local_imports": [
+        "GenericOrbitalBasis",
+        "BalancedTensorBridge"
+      ],
+      "resolved_local_dependencies": [
+        "GenericOrbitalBasis",
+        "BalancedTensorBridge"
+      ],
+      "removed_audit_commands": [
+        "#print axioms tensorHomSpace_iff_groupAlgebra",
+        "#print axioms tensorHomTransport"
+      ],
+      "module_boundary_closures": []
+    },
+    {
+      "module": "TensorSpanCoordinates",
+      "origin": "connections",
+      "original_source": "/home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/agents/connections/TensorSpanCoordinates.lean",
+      "source_sha256": "eab6fbaa570f15f7a6fdbcfead667828a0a505523b52a22897f61d6d96eff61d",
+      "snapshot": "sources/connections/TensorSpanCoordinates.lean",
+      "mathlib_imports": [],
+      "removed_local_imports": [
+        "TensorHomTransport",
+        "MixedSpanCoordinates"
+      ],
+      "resolved_local_dependencies": [
+        "TensorHomTransport",
+        "MixedSpanCoordinates"
+      ],
+      "removed_audit_commands": [
+        "#print axioms actualSpanBasis_entry",
+        "#print axioms actualSpanCoordinates"
+      ],
+      "module_boundary_closures": []
+    },
+    {
+      "module": "MixedAverageBasis",
+      "origin": "finite-tests",
+      "original_source": "/home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/agents/finite-tests/MixedAverageBasis.lean",
+      "source_sha256": "aca37f860e9adf261632b2ecd1bc6ed37a0cb0d266f3064edda955393d556696",
+      "snapshot": "sources/finite-tests/MixedAverageBasis.lean",
+      "mathlib_imports": [
+        "Mathlib.GroupTheory.GroupAction.Quotient",
+        "Mathlib.LinearAlgebra.Basis.SMul"
+      ],
+      "removed_local_imports": [
+        "MixedSpanCoordinates"
+      ],
+      "resolved_local_dependencies": [
+        "MixedSpanCoordinates"
+      ],
+      "removed_audit_commands": [
+        "#print axioms FiniteActionAverage.fiber_card",
+        "#print axioms fullAverage_eq_stabilizer_smul",
+        "#print axioms normalized_fullAverage",
+        "#print axioms fullAverageBasis",
+        "#print axioms fullAverageBasis_generator"
+      ],
+      "module_boundary_closures": [
+        "end"
+      ]
+    },
+    {
+      "module": "GroupAlgebraTensorCoordinates",
+      "origin": "connections",
+      "original_source": "/home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/agents/connections/GroupAlgebraTensorCoordinates.lean",
+      "source_sha256": "3ac203845a2f2a39c8cbc439888b6d2c07f27ec54cbcfc115e8bd2da40cc92c4",
+      "snapshot": "sources/connections/GroupAlgebraTensorCoordinates.lean",
+      "mathlib_imports": [
+        "Mathlib.LinearAlgebra.TensorProduct.Map"
+      ],
+      "removed_local_imports": [
+        "BalancedTensorBridge",
+        "TreeMixedStatements"
+      ],
+      "resolved_local_dependencies": [
+        "BalancedTensorBridge",
+        "TreeMixedStatements"
+      ],
+      "removed_audit_commands": [
+        "#print axioms ind_rightAlgebra",
+        "#print axioms res_leftAlgebra"
+      ],
+      "module_boundary_closures": []
+    },
+    {
+      "module": "TensorFullAverageBasis",
+      "origin": "connections",
+      "original_source": "/home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/agents/connections/TensorFullAverageBasis.lean",
+      "source_sha256": "d64834d5e2fc6427aea99875955ed6d14d65308c8dc6c6561885b42ee7b76908",
+      "snapshot": "sources/connections/TensorFullAverageBasis.lean",
+      "mathlib_imports": [],
+      "removed_local_imports": [
+        "TensorSpanCoordinates",
+        "MixedAverageBasis"
+      ],
+      "resolved_local_dependencies": [
+        "TensorSpanCoordinates",
+        "MixedAverageBasis"
+      ],
+      "removed_audit_commands": [
+        "#print axioms actualFullAverageBasis_pure",
+        "#print axioms actualFullAverageBasis",
+        "#print axioms actualFullAverageBasis_generator"
+      ],
+      "module_boundary_closures": []
+    },
+    {
+      "module": "WreathProofs.WreathCubicRelation",
+      "origin": "root",
+      "original_source": "/home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/lean/WreathProofs/WreathCubicRelation.lean",
+      "source_sha256": "b26c99340a1b1c8d6183c5b82446ac0c3e66b408d2586f810431bba1ba390d52",
+      "snapshot": "sources/root/WreathProofs/WreathCubicRelation.lean",
+      "mathlib_imports": [
+        "Mathlib.GroupTheory.RegularWreathProduct",
+        "Mathlib.Algebra.MonoidAlgebra.Basic",
+        "Mathlib.Data.ZMod.Basic",
+        "Mathlib.Tactic"
+      ],
+      "removed_local_imports": [],
+      "resolved_local_dependencies": [],
+      "removed_audit_commands": [],
+      "module_boundary_closures": [
+        "end"
+      ]
+    },
+    {
+      "module": "WreathProofs.WreathDoubleCosetRecursion",
+      "origin": "root",
+      "original_source": "/home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/lean/WreathProofs/WreathDoubleCosetRecursion.lean",
+      "source_sha256": "14aaf362fb99e1ca99393b0f7c888c98a3df8ee07313d64217ca04a6cf3d56c6",
+      "snapshot": "sources/root/WreathProofs/WreathDoubleCosetRecursion.lean",
+      "mathlib_imports": [
+        "Mathlib.GroupTheory.DoubleCoset"
+      ],
+      "removed_local_imports": [
+        "WreathProofs.WreathCubicRelation"
+      ],
+      "resolved_local_dependencies": [
+        "WreathProofs.WreathCubicRelation"
+      ],
+      "removed_audit_commands": [],
+      "module_boundary_closures": [
+        "end"
+      ]
+    },
+    {
+      "module": "ResidualIntersection",
+      "origin": "finite-tests",
+      "original_source": "/home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/agents/finite-tests/ResidualIntersection.lean",
+      "source_sha256": "421d0730575e42b93024768cd13d9aa5a3d36a9b0d5552cbb28d758ac5a80048",
+      "snapshot": "sources/finite-tests/ResidualIntersection.lean",
+      "mathlib_imports": [],
+      "removed_local_imports": [
+        "WreathProofs.WreathDoubleCosetRecursion"
+      ],
+      "resolved_local_dependencies": [
+        "WreathProofs.WreathDoubleCosetRecursion"
+      ],
+      "removed_audit_commands": [
+        "#print axioms odd_residual_member",
+        "#print axioms even_residual_member",
+        "#print axioms odd_residual",
+        "#print axioms even_residual",
+        "#print axioms even_residual_of_centralizes",
+        "#print axioms even_residual_of_le",
+        "#print axioms even_residual_of_ge"
+      ],
+      "module_boundary_closures": [
+        "end"
+      ]
+    },
+    {
+      "module": "TowerDoubleCosets",
+      "origin": "source",
+      "original_source": "/home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/agents/source/TowerDoubleCosets.lean",
+      "source_sha256": "04a0291f708d400a5012f414d5f25000e7eb09189e63ea6b0b39eb9726d82604",
+      "snapshot": "sources/source/TowerDoubleCosets.lean",
+      "mathlib_imports": [
+        "Mathlib.Tactic"
+      ],
+      "removed_local_imports": [
+        "TreeMixedStatements",
+        "WreathProofs.WreathDoubleCosetRecursion",
+        "ResidualIntersection"
+      ],
+      "resolved_local_dependencies": [
+        "TreeMixedStatements",
+        "WreathProofs.WreathDoubleCosetRecursion",
+        "ResidualIntersection"
+      ],
+      "removed_audit_commands": [
+        "#print axioms recursiveCosetRep_spec",
+        "#print axioms leftRep_spec",
+        "#print axioms rightRep_spec",
+        "#print axioms doubleRep_plus_centralizes",
+        "#print axioms doubleRep_minus_residual",
+        "#print axioms doubleRep_spec",
+        "#print axioms doubleRep_cover",
+        "#print axioms doubleRep_distinct",
+        "#print axioms towerInclusion_succ",
+        "#print axioms levelSub_succ",
+        "#print axioms towerDoubleCosetEquiv",
+        "#print axioms includeByGap_injective",
+        "#print axioms gapRange_succ",
+        "#print axioms leftCosetEquiv",
+        "#print axioms rightCosetEquiv"
+      ],
+      "module_boundary_closures": [
+        "end"
+      ]
+    },
+    {
+      "module": "WreathProofs.WreathTowerNested",
+      "origin": "root",
+      "original_source": "/home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/lean/WreathProofs/WreathTowerNested.lean",
+      "source_sha256": "9d74a117ece2c212f4235ba513b44baf67ba3dfb3ee7bbefd2c4113b1b90c7f2",
+      "snapshot": "sources/root/WreathProofs/WreathTowerNested.lean",
+      "mathlib_imports": [],
+      "removed_local_imports": [
+        "TowerDoubleCosets"
+      ],
+      "resolved_local_dependencies": [
+        "TowerDoubleCosets"
+      ],
+      "removed_audit_commands": [],
+      "module_boundary_closures": [
+        "end"
+      ]
+    },
+    {
+      "module": "WreathProofs.MixedOrbitRepresentatives",
+      "origin": "root",
+      "original_source": "/home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/lean/WreathProofs/MixedOrbitRepresentatives.lean",
+      "source_sha256": "6cf7383510c87fa3c7a5eea8e50fbeca591949052bdb6a3e2cc5f46a9abc21cc",
+      "snapshot": "sources/root/WreathProofs/MixedOrbitRepresentatives.lean",
+      "mathlib_imports": [],
+      "removed_local_imports": [
+        "WreathProofs.MixedOrbitSlice"
+      ],
+      "resolved_local_dependencies": [
+        "WreathProofs.MixedOrbitSlice"
+      ],
+      "removed_audit_commands": [],
+      "module_boundary_closures": [
+        "end"
+      ]
+    },
+    {
+      "module": "WreathProofs.WreathMixedSlices",
+      "origin": "root",
+      "original_source": "/home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/lean/WreathProofs/WreathMixedSlices.lean",
+      "source_sha256": "d270f2fe8f247dff99e041c5d3cc06996193dfac3b26f2c40ab311f282cabba8",
+      "snapshot": "sources/root/WreathProofs/WreathMixedSlices.lean",
+      "mathlib_imports": [],
+      "removed_local_imports": [
+        "WreathProofs.WreathTowerNested",
+        "WreathProofs.MixedOrbitSlice"
+      ],
+      "resolved_local_dependencies": [
+        "WreathProofs.WreathTowerNested",
+        "WreathProofs.MixedOrbitSlice"
+      ],
+      "removed_audit_commands": [],
+      "module_boundary_closures": [
+        "end"
+      ]
+    },
+    {
+      "module": "WreathProofs.WreathPartialConjugationOrbits",
+      "origin": "root",
+      "original_source": "/home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/lean/WreathProofs/WreathPartialConjugationOrbits.lean",
+      "source_sha256": "2a4a440b6d495beff8747e64b096b65eb202045bc89db903b6f7b6384a49d54a",
+      "snapshot": "sources/root/WreathProofs/WreathPartialConjugationOrbits.lean",
+      "mathlib_imports": [
+        "Mathlib.GroupTheory.GroupAction.Quotient"
+      ],
+      "removed_local_imports": [
+        "WreathProofs.WreathCubicRelation"
+      ],
+      "resolved_local_dependencies": [
+        "WreathProofs.WreathCubicRelation"
+      ],
+      "removed_audit_commands": [],
+      "module_boundary_closures": [
+        "end"
+      ]
+    },
+    {
+      "module": "WreathProofs.WreathTowerEmbeddingAPI",
+      "origin": "root",
+      "original_source": "/home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/lean/WreathProofs/WreathTowerEmbeddingAPI.lean",
+      "source_sha256": "b896f828c21800bd50875ce25e14b93276d27320eb68be9298e5c1ed876d80c2",
+      "snapshot": "sources/root/WreathProofs/WreathTowerEmbeddingAPI.lean",
+      "mathlib_imports": [],
+      "removed_local_imports": [
+        "WreathProofs.WreathPartialConjugationOrbits"
+      ],
+      "resolved_local_dependencies": [
+        "WreathProofs.WreathPartialConjugationOrbits"
+      ],
+      "removed_audit_commands": [],
+      "module_boundary_closures": [
+        "end"
+      ]
+    },
+    {
+      "module": "WreathProofs.WreathConjugacyClasses",
+      "origin": "root",
+      "original_source": "/home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/lean/WreathProofs/WreathConjugacyClasses.lean",
+      "source_sha256": "16a9a14311a40d9d73a60c793d512e3896f4a4254f0be3f8235bd96c4946fa7c",
+      "snapshot": "sources/root/WreathProofs/WreathConjugacyClasses.lean",
+      "mathlib_imports": [
+        "Mathlib.Data.Sym.Card",
+        "Mathlib.Algebra.Group.ConjFinite"
+      ],
+      "removed_local_imports": [
+        "WreathProofs.WreathPartialConjugationOrbits"
+      ],
+      "resolved_local_dependencies": [
+        "WreathProofs.WreathPartialConjugationOrbits"
+      ],
+      "removed_audit_commands": [],
+      "module_boundary_closures": [
+        "end"
+      ]
+    },
+    {
+      "module": "WreathProofs.WreathConjugacyLabels",
+      "origin": "root",
+      "original_source": "/home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/lean/WreathProofs/WreathConjugacyLabels.lean",
+      "source_sha256": "584ce24fa1d63b955d7d8f659321555c12ca410b471d934ebb4aa284eab9d8e6",
+      "snapshot": "sources/root/WreathProofs/WreathConjugacyLabels.lean",
+      "mathlib_imports": [],
+      "removed_local_imports": [
+        "WreathProofs.WreathConjugacyClasses",
+        "TreeMixedLabels"
+      ],
+      "resolved_local_dependencies": [
+        "WreathProofs.WreathConjugacyClasses",
+        "TreeMixedLabels"
+      ],
+      "removed_audit_commands": [],
+      "module_boundary_closures": [
+        "end"
+      ]
+    },
+    {
+      "module": "WreathProofs.WreathPartialLabels",
+      "origin": "root",
+      "original_source": "/home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/lean/WreathProofs/WreathPartialLabels.lean",
+      "source_sha256": "d8d32fe0835cec3d92bcf0746e126bd7556085a784fadb5bc5e956da7ad6bac3",
+      "snapshot": "sources/root/WreathProofs/WreathPartialLabels.lean",
+      "mathlib_imports": [],
+      "removed_local_imports": [
+        "WreathProofs.WreathTowerEmbeddingAPI",
+        "WreathProofs.WreathConjugacyLabels",
+        "TowerDoubleCosets"
+      ],
+      "resolved_local_dependencies": [
+        "WreathProofs.WreathTowerEmbeddingAPI",
+        "WreathProofs.WreathConjugacyLabels",
+        "TowerDoubleCosets"
+      ],
+      "removed_audit_commands": [],
+      "module_boundary_closures": [
+        "end"
+      ]
+    },
+    {
+      "module": "TowerMixedQuotient",
+      "origin": "source",
+      "original_source": "/home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/agents/source/TowerMixedQuotient.lean",
+      "source_sha256": "bcd0fbad22517b7ac353bdef9025de3fa7f598fb3c7ca7d8e8179c554a246d47",
+      "snapshot": "sources/source/TowerMixedQuotient.lean",
+      "mathlib_imports": [],
+      "removed_local_imports": [
+        "TowerDoubleCosets",
+        "WreathProofs.WreathMixedSlices",
+        "WreathProofs.MixedOrbitRepresentatives",
+        "WreathProofs.WreathPartialLabels",
+        "WreathProofs.WreathConjugacyLabels"
+      ],
+      "resolved_local_dependencies": [
+        "TowerDoubleCosets",
+        "WreathProofs.WreathMixedSlices",
+        "WreathProofs.MixedOrbitRepresentatives",
+        "WreathProofs.WreathPartialLabels",
+        "WreathProofs.WreathConjugacyLabels"
+      ],
+      "removed_audit_commands": [
+        "#print axioms partialRepAt_spec",
+        "#print axioms mixedRepresentative_spec",
+        "#print axioms overlap_slice_iff",
+        "#print axioms disjoint_slice_iff",
+        "#print axioms residualQuotientEquivGap",
+        "#print axioms residualQuotientEquiv",
+        "#print axioms partialLabelsAt",
+        "#print axioms mixedQuotientEquiv"
+      ],
+      "module_boundary_closures": [
+        "end"
+      ]
+    },
+    {
+      "module": "TreeMixedCard",
+      "origin": "prior-art",
+      "original_source": "/home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/agents/prior-art/TreeMixedCard.lean",
+      "source_sha256": "d2c70403724ea8f8fd0da1bf36d7a93f126230fa5ee2fca8cb9a7eb9171d50c9",
+      "snapshot": "sources/prior-art/TreeMixedCard.lean",
+      "mathlib_imports": [
+        "Mathlib.Tactic"
+      ],
+      "removed_local_imports": [
+        "TreeMixedLabels"
+      ],
+      "resolved_local_dependencies": [
+        "TreeMixedLabels"
+      ],
+      "removed_audit_commands": [
+        "#print axioms cosetLabels_card_div",
+        "#print axioms overlapLabels_card",
+        "#print axioms partialConjLabels_card",
+        "#print axioms disjointLabels_card_identity",
+        "#print axioms disjointLabels_card_div",
+        "#print axioms mixedLabels_card_scaled",
+        "#print axioms mixedLabels_card_closed",
+        "#print axioms mixedLabels_card_rational"
+      ],
+      "module_boundary_closures": [
+        "end"
+      ]
+    },
+    {
+      "module": "WreathProofs.WreathMixedHomBasis",
+      "origin": "root",
+      "original_source": "/home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/lean/WreathProofs/WreathMixedHomBasis.lean",
+      "source_sha256": "b2d165d23e3abf8888d2f888cc0ed83d91515f57c499c4f98c466fdb75374ae6",
+      "snapshot": "sources/root/WreathProofs/WreathMixedHomBasis.lean",
+      "mathlib_imports": [
+        "Mathlib.LinearAlgebra.Dimension.Free"
+      ],
+      "removed_local_imports": [
+        "TowerMixedQuotient",
+        "TensorSpanCoordinates",
+        "TreeMixedCard"
+      ],
+      "resolved_local_dependencies": [
+        "TowerMixedQuotient",
+        "TensorSpanCoordinates",
+        "TreeMixedCard"
+      ],
+      "removed_audit_commands": [],
+      "module_boundary_closures": [
+        "end"
+      ]
+    },
+    {
+      "module": "WreathProofs.WreathMixedHomAverageBasis",
+      "origin": "root",
+      "original_source": "/home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/lean/WreathProofs/WreathMixedHomAverageBasis.lean",
+      "source_sha256": "4de5cb5eaf9d3ce182b962e582e1ca924fe9d31fea9bacff625c8d1468940c99",
+      "snapshot": "sources/root/WreathProofs/WreathMixedHomAverageBasis.lean",
+      "mathlib_imports": [],
+      "removed_local_imports": [
+        "WreathProofs.WreathMixedHomBasis",
+        "TensorFullAverageBasis"
+      ],
+      "resolved_local_dependencies": [
+        "WreathProofs.WreathMixedHomBasis",
+        "TensorFullAverageBasis"
+      ],
+      "removed_audit_commands": [],
+      "module_boundary_closures": [
+        "end"
+      ]
+    },
+    {
+      "module": "WreathProofs.MixedAverageInvariant",
+      "origin": "root",
+      "original_source": "/home/lazyinspirit/Projects/open-math-agents/.oma/wreath-exploration/lean/WreathProofs/MixedAverageInvariant.lean",
+      "source_sha256": "0f5e33cba43d0242c0bf731d90f8be43b5f0f6f610be553ea509e875bb930ec3",
+      "snapshot": "sources/root/WreathProofs/MixedAverageInvariant.lean",
+      "mathlib_imports": [],
+      "removed_local_imports": [
+        "MixedAverageBasis"
+      ],
+      "resolved_local_dependencies": [
+        "MixedAverageBasis"
+      ],
+      "removed_audit_commands": [],
+      "module_boundary_closures": [
+        "end"
+      ]
+    }
+  ],
+  "audit_declarations": [
+    "WreathHomBridge.algebraBalancedTensor_equiv",
+    "WreathHomBridge.ind_rightAlgebra",
+    "WreathHomBridge.res_leftAlgebra",
+    "WreathHomBridge.actualFullAverageBasis_pure",
+    "WreathTowerMixedQuotient.mixedQuotientEquiv",
+    "WreathTowerMixedQuotient.mixedRepresentative_spec",
+    "WreathPartialLabels.partialRep_spec",
+    "WreathMixedHomBasis",
+    "WreathMixedHom.dimension_rational",
+    "WreathMixedHom.c_eq_conjClasses",
+    "WreathMixedHomAverageBasis",
+    "MixedAverageInvariant",
+    "WreathMixedHom.averageBasis_pure"
+  ],
+  "stable_source_gate": "Satisfied by root final-source notification; all supplied final source digests verified before build",
+  "owner_olean_dependencies": false,
+  "mathematical_changes": false,
+  "source_repositories_modified": false,
+  "upstream_rebuild": false,
+  "excluded_duplicate_modules": [
+    "WreathProofs.WreathResidualIntersection"
+  ],
+  "native_build_exit_code": 0,
+  "native_import_exit_code": 0,
+  "old4_33_attempt": {
+    "exit_code": 1,
+    "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "missing_import": "Mathlib.Data.Sym.Sym2.Card",
+    "proof_elaboration_reached": false,
+    "source_modified": false
+  },
+  "accepted_site4_33": {
+    "toolchain": "Lean4.33.1",
+    "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "source_sha256": "013c974552d57d3b6f0026fd56c6fb92c5f7abf96672cf6af2c3709b48ba284c",
+    "build_exit_code": 0,
+    "downstream_import_exit_code": 0,
+    "adaptation_manifest": "compat433/API-adaptation.json",
+    "math_statements_or_arguments_changed": false
+  }
+}
