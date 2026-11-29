@@ -61,3 +61,7 @@ Historical build records are in [verification](verification); exact source prove
 ## Attribution and licence
 
 The original question is due to Mee Seong Im and Can Ozan Oğuz. Owner-library and generated-proof provenance is retained. This contribution is released under [Apache-2.0](LICENSE); see [NOTICE](NOTICE). GitHub authorship and any eventual site credit belong to **Alphabeta-Math**.
+
+## Abstract and submission review, 30 November 2026
+
+Both articles now identify the exact source question, its scope, and the specific use of Ian Xiao’s string-diagram machinery. [Two independent GPT-6.1 Sol/high reviews](docs/reviews/abstract-20261130) accepted the abstracts and the new one-step statement. The mathematical sections and existing proofs are unchanged. The source findings and reading limits are recorded in the review reports.
