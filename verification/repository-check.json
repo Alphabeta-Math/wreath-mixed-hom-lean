@@ -72,6 +72,8 @@
   "mathlib_revision": "0df444a360eaa60ab8c11dca51a86af692955474",
   "lean": "4.33.1",
   "dependencies": "Existing pinned caches used for this local check; excluded from Git.",
-  "english_pdf_sha256": "9abf0ebf07bcaf94526b2c20c41c0a2960b4ea5427e06ffff52144abd521c6de",
-  "english_tex_sha256": "a91802014b968b0df6456e9350d93049136acd977fc69c31b513411573130d7f"
+  "english_pdf_sha256": "d528c085a0e06781ca00944069191087ebc5c4415662e7ad5b6bf7abb2ed088b",
+  "english_tex_sha256": "4ea7dc94242b5b368bd136d715699bbc1e355135d92f26f40f1729f33c18d07f",
+  "english_author": "Ian Xiao",
+  "english_attribution_update": "Author/byline and PDF metadata updated; mathematical content and Lean sources unchanged."
 }

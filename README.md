@@ -1,6 +1,6 @@
 # Explicit mixed Hom bases for the binary wreath-product tower
 
-English and Lean proofs of the mixed induction–restriction **bimodule Hom-space question** in Im–Oğuz, [arXiv:2106.07776v2, §5, first bullet](https://arxiv.org/abs/2106.07776). Prepared for **Alphabeta-Math** with Codex and GPT-6.1 Sol proof assistants.
+English and Lean proofs of the mixed induction–restriction **bimodule Hom-space question** in Im–Oğuz, [arXiv:2106.07776v2, §5, first bullet](https://arxiv.org/abs/2106.07776). By **Ian Xiao (Alphabeta-Math)**, with Codex and GPT-6.1 Sol proof assistants.
 
 ## English proof
 
