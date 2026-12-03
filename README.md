@@ -4,7 +4,7 @@
 
 All proof ideas are generated with the assistance of Codex and GPT-6.1 Sol, using theories developed in [Bimodule String Diagrams and the Generalized Mackey Decomposition](https://github.com/Alphabeta-Math/mackey-bimodule-diagrams-lean).
 
-**✓ Lean verified**: actual tensor-bimodule Hom basis, recursive labels, dimension formulas and pure-tensor formula.
+**✓ Lean verified.**
 
 English and Lean proofs of the mixed induction–restriction **bimodule Hom-space question** in Im–Oğuz, [arXiv:2106.07776v2, §5, first bullet](https://arxiv.org/abs/2106.07776). By **Ian Xiao (Alphabeta-Math)**, with Codex and GPT-6.1 Sol proof assistants.
 
@@ -76,4 +76,4 @@ Both articles now identify the exact source question, its scope, and the specifi
 
 ## English disclosure revision
 
-The [editorial revision receipt](publication/ai-usage-disclaimer/citation-revision.json) records the current PDF and source hashes. The mathematical bodies and all tracked Lean sources are unchanged. Earlier review, build and publication hashes describe their historical snapshots.
+The [editorial revision receipt](publication/ai-usage-disclaimer/simple-status-revision.json) records the current PDF and source hashes. The mathematical bodies and all tracked Lean sources are unchanged. Earlier review, build and publication hashes describe their historical snapshots.
