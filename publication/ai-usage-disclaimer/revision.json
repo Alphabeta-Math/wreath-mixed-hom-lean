@@ -1,0 +1,42 @@
+{
+  "recorded_at_utc": "2026-12-03T12:04:58.659846+00:00",
+  "change": "Owner-requested AI usage disclaimer immediately after Abstract and tick before Lean verified.",
+  "disclaimer": "All proof ideas are generated with the assistance of Codex and GPT-6.1 Sol, using theories developed in Bimodule String Diagrams and the Generalized Mackey Decomposition.",
+  "editorial_revision_only": true,
+  "lean_sources_changed": false,
+  "tracked_lean_files": 11,
+  "tracked_lean_tree_sha256": "c06ec9f87386852dfc929c354c82b65aad78105655072616cffc84f37480ed96",
+  "mathematical_bodies_changed": false,
+  "proof_evidence": "Existing native or standalone compile, axiom and dependency checks; no new proof checks are claimed by rebuilding PDFs.",
+  "historical_hashes": "Earlier source-freeze, English review and publication receipts identify their recorded Git snapshots.",
+  "tex_build_environment": "TeX Live 2025, user-local data packages via TEXMFHOME; SOURCE_DATE_EPOCH=1796256000.",
+  "papers": [
+    {
+      "source": "english/mixed-hom-vector-spaces.tex",
+      "slug": "wreath-mixed-hom",
+      "scope": "actual tensor-bimodule Hom basis, recursive labels, dimension formulas and pure-tensor formula",
+      "before_commit": "5d13bc95edc86c20039799d8f44d1e36b0f7b02a",
+      "before_source_sha256": "8ad3fd76641ca2868cae885a6f8a013f7a89d7ea9f155ff18c7afad167d15232",
+      "before_pdf_sha256": "ae1968272297be878d2b180cdf8ec6d39ae46d78ff0193e99e0d990d82ce1c01",
+      "mathematical_body_sha256": "d0756f499cc824611b307072e24e145c06f92c55cce8830192beeaead64d6bc2",
+      "source_sha256": "6ab357fdd56b2313acfe930ba54b70b81278a39ddfbbc4ce698dc686c7049d7a",
+      "engine": "pdflatex",
+      "pdf_sha256": "1758f1ccd05b3d36faaa3c6afb56dc9a5cebf8c185f5a51824975545418e1ced",
+      "pdf_bytes": 350117,
+      "build_command": [
+        "pdflatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "mixed-hom-vector-spaces.tex"
+      ],
+      "passes": 3,
+      "build_warnings": [],
+      "typography_note": "Latin Modern font package added for readable, searchable T1-encoded text; mathematical body unchanged.",
+      "pages": 9,
+      "pdf_text_disclaimer_verified": true,
+      "pdf_tick_verified": true,
+      "build_log": "publication/ai-usage-disclaimer/wreath-mixed-hom-build.log.gz",
+      "build_log_sha256": "a07a2f0baef1f28c090d039bf6af36011cb06cc9b1c0cc47c566c9568aa13c19"
+    }
+  ]
+}

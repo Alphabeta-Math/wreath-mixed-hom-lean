@@ -1,5 +1,6 @@
 \documentclass[11pt]{article}
 \usepackage[T1]{fontenc}
+\usepackage{lmodern}
 \usepackage{amsmath,amssymb,amsthm,geometry,hyperref}
 \geometry{margin=1in}
 \newtheorem{theorem}{Theorem}
@@ -22,8 +23,11 @@
 Im--O\u{g}uz, \emph{Natural transformations between induction and restriction on iterated wreath product of symmetric group of order 2}~\cite[\S4, p.~17; \S5, p.~19, first question]{IO}, ask for explicit mixed induction--restriction Hom spaces in the binary wreath tower. Over any field of characteristic zero, we determine the bimodule-linear maps between $\kk[A_m]\otimes_{\kk[A_p]}\kk[A_n]$ and $\kk[A_m]\otimes_{\kk[A_q]}\kk[A_n]$ for all $p,q\leq\min(m,n)$, including the missing unequal-level case $p\ne q$. We give recursive basis labels, each basis map on every pure tensor, and a closed dimension formula. The proof uses the balanced-biset realization, generalized Mackey double-coset and residual-intersection reduction, and finite-orbit method for bimodule maps developed in Xiao's string-diagram framework~\cite{XiaoMackey}.
 \end{abstract}
 
-\noindent\textbf{AI usage and responsibility.} Codex was used for ideation and Lean formalization. The proofs use machinery that I developed in \emph{Bimodule String Diagrams and the Generalized Mackey Decomposition}~\cite{XiaoMackey}. I take full responsibility for the correctness of the proofs and their formalization.
-\medskip
+\section*{AI usage disclaimer}
+All proof ideas are generated with the assistance of Codex and GPT-6.1 Sol, using theories developed in Bimodule String Diagrams and the Generalized Mackey Decomposition.
+
+\noindent\(\checkmark\) \textbf{Lean verified.} Actual tensor-bimodule Hom basis, recursive labels, dimension formulas and pure-tensor formula.\par
+
 
 \noindent\textbf{Status.} The English vector-space argument below and its Lean counterpart are complete. The actual tensor-bimodule Hom basis, recursive orbit labels, closed dimension formulas, and displayed full-average formula on every pure tensor have passed native Lean compilation and standard-axiom audits.
 

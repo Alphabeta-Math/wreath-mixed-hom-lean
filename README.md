@@ -1,5 +1,11 @@
 # Explicit mixed Hom bases for the binary wreath-product tower
 
+## AI usage disclaimer
+
+All proof ideas are generated with the assistance of Codex and GPT-6.1 Sol, using theories developed in Bimodule String Diagrams and the Generalized Mackey Decomposition.
+
+**✓ Lean verified**: actual tensor-bimodule Hom basis, recursive labels, dimension formulas and pure-tensor formula.
+
 English and Lean proofs of the mixed induction–restriction **bimodule Hom-space question** in Im–Oğuz, [arXiv:2106.07776v2, §5, first bullet](https://arxiv.org/abs/2106.07776). By **Ian Xiao (Alphabeta-Math)**, with Codex and GPT-6.1 Sol proof assistants.
 
 ## English proof
@@ -67,3 +73,7 @@ The original question is due to Mee Seong Im and Can Ozan Oğuz. Owner-library a
 Both articles now identify the exact source question, its scope, and the specific use of Ian Xiao’s string-diagram machinery. [Two independent GPT-6.1 Sol/high reviews](docs/reviews/abstract-20261130) accepted the abstracts and the new one-step statement. The mathematical sections and existing proofs are unchanged. The source findings and reading limits are recorded in the review reports.
 
 [Published PDF](https://getcurious.cc/downloads/wreath-mixed-hom.pdf) · [Source-scoped draft PR #99806](https://github.com/lefttosolve2/open-math-agents/pull/99806) · [Publication record](docs/publication-20261130.json). The draft awaits catalogue scope splitting and human translation review.
+
+## English disclosure revision
+
+The [editorial revision receipt](publication/ai-usage-disclaimer/revision.json) records the current PDF and source hashes. The mathematical bodies and all tracked Lean sources are unchanged. Earlier review, build and publication hashes describe their historical snapshots.
